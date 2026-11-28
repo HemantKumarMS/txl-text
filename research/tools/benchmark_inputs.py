@@ -11,7 +11,8 @@ from pathlib import Path
 from urllib.request import urlopen
 
 
-ROOT = Path(__file__).resolve().parent
+RESEARCH = Path(__file__).resolve().parents[1]
+CORPUS = RESEARCH.parent / "compression-lab-inputs"
 LOGHUB = "https://raw.githubusercontent.com/logpai/loghub/dd61d0952749ee7963bde24220d1be5ede023033"
 ZENODO = "https://zenodo.org/records/8196385/files"
 SOURCES = {
@@ -55,10 +56,10 @@ def obtain(url: str, member: str | None, size: int) -> bytes:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("names", metavar="NAME", nargs="*", help="file name, or all files when omitted")
-    parser.add_argument("--root", type=Path, default=ROOT / "compression-lab-inputs")
+    parser.add_argument("--root", type=Path, default=CORPUS)
     parser.add_argument("--fetch", action="store_true", help="download missing files, never replace local files")
     args = parser.parse_args()
-    report = json.loads((ROOT / "typed-benchmark-results.json").read_text(encoding="utf-8"))
+    report = json.loads((RESEARCH / "benchmarks" / "typed-benchmark-results.json").read_text(encoding="utf-8"))
     expected = {row["name"]: row for row in report["files"]}
     if unknown := set(args.names) - expected.keys():
         parser.error(f"unknown dataset: {', '.join(sorted(unknown))}")

@@ -1,4 +1,4 @@
-The research reproduction patch logshrink-environment.patch includes
+The research reproduction patch research/logshrink/logshrink-environment.patch includes
 context from LogShrink revision 59ce49434eec06c709c7e16027a46214a6c37961:
 https://github.com/IntelligentDDS/LogShrink
 

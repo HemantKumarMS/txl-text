@@ -24,10 +24,11 @@ txl = "txl_text:main"
 [project.urls]
 Repository = "https://github.com/HemantKumarMS/txl-text"
 Issues = "https://github.com/HemantKumarMS/txl-text/issues"
-Paper = "https://github.com/HemantKumarMS/txl-text/blob/main/PAPER.md"
+Paper = "https://github.com/HemantKumarMS/txl-text/blob/main/docs/PAPER.md"
 
 [tool.setuptools]
 py-modules = ["txl_text"]
+package-dir = {"" = "src"}
 
 [tool.setuptools.dynamic]
 version = {attr = "txl_text.__version__"}

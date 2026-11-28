@@ -5,10 +5,10 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parent
+REPORTS = Path(__file__).resolve().parents[1] / "benchmarks"
 
 
-def report(name: str, root: Path = ROOT) -> dict:
+def report(name: str, root: Path = REPORTS) -> dict:
     return json.loads((root / name).read_text(encoding="utf-8"))
 
 
@@ -29,7 +29,7 @@ def verify_identity(current: dict, reference: dict) -> None:
         raise ValueError(f"{current['name']}: input bytes differ between reports")
 
 
-def summarize(runs: Path = ROOT) -> dict:
+def summarize(runs: Path = REPORTS) -> dict:
     measured = {}
     for name in ("joint-benchmark-results.json", "joint-mac-holdout-results.json"):
         for row in report(name, runs)["files"]:
@@ -110,7 +110,7 @@ def summarize(runs: Path = ROOT) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--runs", type=Path, default=ROOT, help="directory with the current four TXL trial reports")
+    parser.add_argument("--runs", type=Path, default=REPORTS, help="directory with the current four TXL trial reports")
     parser.add_argument("--json", type=Path, help="write the summary to a new file")
     args = parser.parse_args()
     text = json.dumps(summarize(args.runs), indent=2)

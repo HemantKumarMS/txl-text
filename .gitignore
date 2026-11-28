@@ -5,7 +5,6 @@ __pycache__/
 build/
 dist/
 TestData/
-LogShrink/
+/LogShrink/
 rerun/
-compression-lab-inputs/**/*.log
-compression-lab-inputs/*.txt
+compression-lab-inputs/

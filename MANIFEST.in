@@ -1,4 +1,5 @@
 include txl.py compression_lab.py
 prune TestData
 prune compression-lab-inputs
+prune tests
 global-exclude *.txl

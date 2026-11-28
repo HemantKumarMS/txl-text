@@ -1,6 +1,6 @@
 import unittest
 
-from compare_logshrink import apply_correction, correction, package, unpackage
+from research.tools.compare_logshrink import apply_correction, correction, package, unpackage
 
 
 class LogShrinkComparisonTests(unittest.TestCase):

@@ -1,7 +1,7 @@
 """Compatibility entry point for the original TXL research harness."""
 
-from txl_text import *  # noqa: F403
-from txl_text import main
+from src.txl_text import *  # noqa: F403
+from src.txl_text import main
 
 
 if __name__ == "__main__":
