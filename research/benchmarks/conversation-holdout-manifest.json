@@ -1,0 +1,21 @@
+{
+  "selection": "Two previously unused LogHub datasets: the lexicographically first .log member, at most 2 MiB ending at the last complete LF-terminated row when clipping is required. Selected before evaluating the predictor.",
+  "files": [
+    {
+      "name": "HPC.log",
+      "url": "https://zenodo.org/records/8196385/files/HPC.zip",
+      "member": "HPC.log",
+      "cap": 2097152,
+      "input_bytes": 2097143,
+      "sha256": "2b82f6ceb8f587e12939009f3ad5c90474e5eb4295959a88281617565ea76303"
+    },
+    {
+      "name": "HealthApp.log",
+      "url": "https://zenodo.org/records/8196385/files/HealthApp.tar.gz",
+      "member": "HealthApp.log",
+      "cap": 2097152,
+      "input_bytes": 2097119,
+      "sha256": "2b43ac091937fca7d42a2ae56d432965ff36307f3d7706051d54ddc59aadfbac"
+    }
+  ]
+}

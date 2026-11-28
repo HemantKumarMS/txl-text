@@ -1,0 +1,61 @@
+{
+  "python": "3.12.10",
+  "files": [
+    {
+      "name": "Proxifier.log",
+      "input_bytes": 2541814,
+      "sha256": "d3b49ce02eaff3af6d190461b3c06363c9ee120ea01c2b3d3e7bee797d5217d7",
+      "wall_s": 17.579,
+      "methods": {
+        "extended-clock": {
+          "columns": 6,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 87879,
+            "bzip2": 88611,
+            "lzma2": 87914
+          },
+          "best_bytes": 87879
+        },
+        "source-grouping": {
+          "columns": 6,
+          "source_lane": 5,
+          "bytes_by_codec": {
+            "deflate": 83670,
+            "bzip2": 84376,
+            "lzma2": 83706
+          },
+          "best_bytes": 83670
+        }
+      }
+    },
+    {
+      "name": "Zookeeper.log",
+      "input_bytes": 10426438,
+      "sha256": "5c793ff30e960e387845fa81e595977a9037bc4801ef67f6c3298622d5d4572a",
+      "wall_s": 131.231,
+      "methods": {
+        "extended-clock": {
+          "columns": 2,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 70247,
+            "bzip2": 70899,
+            "lzma2": 70286
+          },
+          "best_bytes": 70247
+        },
+        "source-grouping": {
+          "columns": 2,
+          "source_lane": 0,
+          "bytes_by_codec": {
+            "deflate": 70882,
+            "bzip2": 71522,
+            "lzma2": 70922
+          },
+          "best_bytes": 70882
+        }
+      }
+    }
+  ]
+}

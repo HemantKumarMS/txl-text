@@ -35,22 +35,22 @@ SOURCES = {
 }
 
 
-def obtain(url: str, member: str | None, size: int) -> bytes:
+def obtain(url: str, member: str | None, limit: int) -> bytes:
     with urlopen(url, timeout=60) as response:
         if member is None:
-            return response.read(size + 1)
+            return response.read(limit + 1)
         with tempfile.TemporaryFile() as downloaded:
             shutil.copyfileobj(response, downloaded)
             downloaded.seek(0)
             if url.endswith(".zip"):
                 with zipfile.ZipFile(downloaded) as archive, archive.open(member) as source:
-                    return source.read(size + 1)
+                    return source.read(limit + 1)
             with tarfile.open(fileobj=downloaded) as archive:
                 source = archive.extractfile(member)
                 if source is None:
                     raise ValueError(f"{member} is not a file in {url}")
                 with source:
-                    return source.read(size + 1)
+                    return source.read(limit + 1)
 
 
 def main() -> None:
@@ -58,12 +58,16 @@ def main() -> None:
     parser.add_argument("names", metavar="NAME", nargs="*", help="file name, or all files when omitted")
     parser.add_argument("--root", type=Path, default=CORPUS)
     parser.add_argument("--fetch", action="store_true", help="download missing files, never replace local files")
+    parser.add_argument("--conversation", action="store_true", help="use only the frozen conversation holdouts")
     args = parser.parse_args()
-    report = json.loads((RESEARCH / "benchmarks" / "typed-benchmark-results.json").read_text(encoding="utf-8"))
+    filename = "conversation-holdout-manifest.json" if args.conversation else "typed-benchmark-results.json"
+    report = json.loads((RESEARCH / "benchmarks" / filename).read_text(encoding="utf-8"))
     expected = {row["name"]: row for row in report["files"]}
+    sources = ({f"conversation-holdout/{row['name']}": (row["url"], row["member"]) for row in expected.values()}
+               if args.conversation else SOURCES)
     if unknown := set(args.names) - expected.keys():
         parser.error(f"unknown dataset: {', '.join(sorted(unknown))}")
-    for relative, (url, member) in SOURCES.items():
+    for relative, (url, member) in sources.items():
         name = Path(relative).name
         if args.names and name not in args.names:
             continue
@@ -72,7 +76,10 @@ def main() -> None:
         present = target.is_file()
         if not present and not args.fetch:
             parser.error(f"missing {target}; rerun with --fetch")
-        data = target.read_bytes() if present else obtain(url, member, row["input_bytes"])
+        cap = row.get("cap")
+        data = target.read_bytes() if present else obtain(url, member, cap or row["input_bytes"])
+        if not present and cap is not None and len(data) > cap:
+            data = data[:data.rfind(b"\n", 0, cap) + 1]
         if len(data) != row["input_bytes"] or hashlib.sha256(data).hexdigest() != row["sha256"]:
             parser.error(f"{target}: bytes differ from the frozen benchmark input")
         if not present:

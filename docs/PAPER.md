@@ -158,3 +158,21 @@ calculations, and the [raw evidence index](REPRODUCING.md#benchmark-evidence)
 links every saved benchmark stage. The input corpus is based on
 [LogHub](https://github.com/logpai/loghub) and its
 [frozen Zenodo record](https://zenodo.org/records/8196385).
+
+## 6. Follow-up: grouping by source and extending clock prediction
+
+The [follow-up experiments](REPRODUCING.md#conversation-experiment) tested
+whether messages compress better when grouped by a recurring header field,
+and whether integer wavelets help clock streams. Grouping improved Proxifier.
+Ordinary time differences beat wavelets on every clock lane tested, but
+recognizing bracket-ended and millisecond clock fields improved the full
+Proxifier and ZooKeeper archives.
+
+Keeping the best result per file reduced the four development archives
+from 304,575 to 295,179 bytes (3.1%). That is about 1.2% below the byte
+total implied by LogPrism's published ratios, not a head-to-head result.
+The best prototype saved just four bytes in total on the two frozen
+holdouts. The workflow verified byte-exact recovery across 96 complete
+archives, including controls. This is a separate prototype, not a change to
+the released `txl` CLI. See the [complete follow-up
+results](../research/benchmarks/extended-clock-summary.json).

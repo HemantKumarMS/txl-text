@@ -1,0 +1,44 @@
+{
+  "method": "Clock lanes only, not complete log archives. Identical framing, flags, literals and LZMA2 settings.",
+  "files": [
+    {
+      "name": "Proxifier.log",
+      "input_bytes": 2541814,
+      "sha256": "d3b49ce02eaff3af6d190461b3c06363c9ee120ea01c2b3d3e7bee797d5217d7",
+      "clock_lane": 1,
+      "lane_bytes": 234619,
+      "matching_rows": 21329,
+      "lane_archives": {
+        "delta": 5514,
+        "haar-clock": 8183,
+        "haar-delta": 7512
+      }
+    },
+    {
+      "name": "Linux.log",
+      "input_bytes": 2349686,
+      "sha256": "b541078328bf5402c254e7e8971a95963c464858031889ff6e15b6d1a857d490",
+      "clock_lane": 2,
+      "lane_bytes": 255670,
+      "matching_rows": 25567,
+      "lane_archives": {
+        "delta": 14206,
+        "haar-clock": 22317,
+        "haar-delta": 22671
+      }
+    },
+    {
+      "name": "Zookeeper.log",
+      "input_bytes": 10426438,
+      "sha256": "5c793ff30e960e387845fa81e595977a9037bc4801ef67f6c3298622d5d4572a",
+      "clock_lane": 1,
+      "lane_bytes": 1041320,
+      "matching_rows": 74380,
+      "lane_archives": {
+        "delta": 23185,
+        "haar-clock": 41217,
+        "haar-delta": 41770
+      }
+    }
+  ]
+}

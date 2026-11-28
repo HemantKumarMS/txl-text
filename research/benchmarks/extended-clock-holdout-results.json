@@ -1,0 +1,61 @@
+{
+  "python": "3.12.10",
+  "files": [
+    {
+      "name": "HealthApp.log",
+      "input_bytes": 2097119,
+      "sha256": "2b43ac091937fca7d42a2ae56d432965ff36307f3d7706051d54ddc59aadfbac",
+      "wall_s": 17.291,
+      "methods": {
+        "extended-clock": {
+          "columns": 2,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 56144,
+            "bzip2": 56727,
+            "lzma2": 56186
+          },
+          "best_bytes": 56144
+        },
+        "source-grouping": {
+          "columns": 2,
+          "source_lane": 0,
+          "bytes_by_codec": {
+            "deflate": 54134,
+            "bzip2": 54687,
+            "lzma2": 54174
+          },
+          "best_bytes": 54134
+        }
+      }
+    },
+    {
+      "name": "HPC.log",
+      "input_bytes": 2097143,
+      "sha256": "2b82f6ceb8f587e12939009f3ad5c90474e5eb4295959a88281617565ea76303",
+      "wall_s": 13.228,
+      "methods": {
+        "extended-clock": {
+          "columns": 6,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 69687,
+            "bzip2": 70318,
+            "lzma2": 69726
+          },
+          "best_bytes": 69687
+        },
+        "source-grouping": {
+          "columns": 6,
+          "source_lane": 1,
+          "bytes_by_codec": {
+            "deflate": 69683,
+            "bzip2": 70297,
+            "lzma2": 69722
+          },
+          "best_bytes": 69683
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "method": "Select the smallest of prior TXL and all byte-exact experimental archives per input. LogPrism counts are paper-implied, not independently measured archives.",
+  "development": {
+    "files": [
+      {
+        "name": "Proxifier.log",
+        "winner": "extended-clock+source-grouping",
+        "selected_bytes": 83670,
+        "candidate_bytes": {
+          "prior-txl": 88768,
+          "global-transition": 89469,
+          "source-transition": 88554,
+          "source-grouping": 84559,
+          "extended-clock": 87879,
+          "extended-clock+source-grouping": 83670
+        },
+        "bytes_saved": 5098,
+        "pct_smaller_than_prior": 5.7431,
+        "logprism_paper_implied_bytes": 85155.7506,
+        "txl_bytes_above_paper_estimate": -1485.7506
+      },
+      {
+        "name": "Linux.log",
+        "winner": "prior-txl",
+        "selected_bytes": 63831,
+        "candidate_bytes": {
+          "prior-txl": 63831,
+          "global-transition": 67004,
+          "source-transition": 67004,
+          "source-grouping": 66292
+        },
+        "bytes_saved": 0,
+        "pct_smaller_than_prior": 0.0,
+        "logprism_paper_implied_bytes": 61280.7031,
+        "txl_bytes_above_paper_estimate": 2550.2969
+      },
+      {
+        "name": "Zookeeper.log",
+        "winner": "extended-clock",
+        "selected_bytes": 70247,
+        "candidate_bytes": {
+          "prior-txl": 74545,
+          "global-transition": 76883,
+          "source-transition": 76883,
+          "source-grouping": 75180,
+          "extended-clock": 70247,
+          "extended-clock+source-grouping": 70882
+        },
+        "bytes_saved": 4298,
+        "pct_smaller_than_prior": 5.7656,
+        "logprism_paper_implied_bytes": 72535.7794,
+        "txl_bytes_above_paper_estimate": -2288.7794
+      },
+      {
+        "name": "Apache.log",
+        "winner": "prior-txl",
+        "selected_bytes": 77431,
+        "candidate_bytes": {
+          "prior-txl": 77431,
+          "global-transition": 100726,
+          "source-transition": 99650,
+          "source-grouping": 97040
+        },
+        "bytes_saved": 0,
+        "pct_smaller_than_prior": 0.0,
+        "logprism_paper_implied_bytes": 79836.406,
+        "txl_bytes_above_paper_estimate": -2405.406
+      }
+    ],
+    "prior_bytes": 304575,
+    "selected_bytes": 295179,
+    "bytes_saved": 9396,
+    "pct_smaller_than_prior": 3.085,
+    "logprism_paper_implied_bytes": 298808.6392,
+    "txl_bytes_above_paper_estimate": -3629.6392
+  },
+  "holdout": {
+    "files": [
+      {
+        "name": "HealthApp.log",
+        "winner": "prior-txl",
+        "selected_bytes": 46838,
+        "candidate_bytes": {
+          "prior-txl": 46838,
+          "global-transition": 56818,
+          "source-transition": 55003,
+          "source-grouping": 54134,
+          "extended-clock": 56144,
+          "extended-clock+source-grouping": 54134
+        },
+        "bytes_saved": 0,
+        "pct_smaller_than_prior": 0.0
+      },
+      {
+        "name": "HPC.log",
+        "winner": "source-grouping",
+        "selected_bytes": 69683,
+        "candidate_bytes": {
+          "prior-txl": 69687,
+          "global-transition": 70086,
+          "source-transition": 70065,
+          "source-grouping": 69683,
+          "extended-clock": 69687,
+          "extended-clock+source-grouping": 69683
+        },
+        "bytes_saved": 4,
+        "pct_smaller_than_prior": 0.0057
+      }
+    ],
+    "prior_bytes": 116525,
+    "selected_bytes": 116521,
+    "bytes_saved": 4,
+    "pct_smaller_than_prior": 0.0034
+  }
+}

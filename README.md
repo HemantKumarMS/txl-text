@@ -40,6 +40,11 @@ existing outputs, and existing `.txl` archives still work.
 [Research paper](docs/PAPER.md) · [Benchmark summary](research/benchmarks/benchmark-summary.json) ·
 [Reproduction guide](docs/REPRODUCING.md)
 
+**Research follow-up:** [Source grouping and extended clock prediction](docs/REPRODUCING.md#conversation-experiment)
+made the four development archives **3.1% smaller** than prior TXL. The two
+held-out excerpts saved only four bytes total. These are experimental
+results, not new modes in the released CLI.
+
 ## Repository layout
 
 | Folder | Contents |

@@ -572,8 +572,29 @@ def split_header_columns(data: bytes, ipv4: bool = False, joint: bool = False, c
     return min((pack_header_columns(rows, count, ipv4, joint, clock) for count in COLUMN_COUNTS), key=len)
 
 
-def join_header_columns(data: bytes, size: int, ipv4: bool = False, joint: bool = False,
-                        clock: bool = False) -> bytes:
+def decode_column(payload: bytes, size: int, mode: int) -> bytes:
+    try:
+        if mode == CLOCK_COLUMN_MODE:
+            lane = unpack_clock_lane(payload, size)
+        else:
+            lane = lzma.decompress(payload, format=lzma.FORMAT_RAW, filters=COLUMN_FILTERS)
+    except lzma.LZMAError as exc:
+        raise ValueError("invalid header column stream") from exc
+    if mode == 1:
+        lane = join_templates(lane, size)
+    elif mode == IPV4_COLUMN_MODE:
+        lane = join_ipv4_dictionary(lane, size)
+    elif mode == JOINT_COLUMN_MODE:
+        lane = join_ipv4_joint(lane, size)
+    if len(lane) != size:
+        raise ValueError("wrong header column size")
+    return lane
+
+
+def decode_header_columns(
+    data: bytes, size: int, ipv4: bool = False, joint: bool = False, clock: bool = False,
+    extra_modes: dict[int, Callable[[bytes], bytes]] | None = None,
+) -> list[list[bytes]]:
     if not data or data[0] not in COLUMN_COUNTS:
         raise ValueError("invalid header column count")
     columns, offset = [], 1
@@ -582,7 +603,8 @@ def join_header_columns(data: bytes, size: int, ipv4: bool = False, joint: bool 
         uses_ipv4 = ipv4 and column == data[0] and mode == IPV4_COLUMN_MODE
         uses_joint = joint and mode == JOINT_COLUMN_MODE
         uses_clock = clock and mode == CLOCK_COLUMN_MODE
-        if mode >= 2 and not (uses_ipv4 or uses_joint or uses_clock):
+        extra = extra_modes.get(mode) if extra_modes else None
+        if mode >= 2 and not (uses_ipv4 or uses_joint or uses_clock or extra):
             if mode - 2 >= len(columns):
                 raise ValueError("invalid header column reference")
             columns.append(columns[mode - 2])
@@ -592,25 +614,22 @@ def join_header_columns(data: bytes, size: int, ipv4: bool = False, joint: bool 
         end = offset + length
         if lane_size > size or end > len(data):
             raise ValueError("truncated header column")
-        try:
-            if uses_clock:
-                lane = unpack_clock_lane(data[offset:end], lane_size)
-            else:
-                lane = lzma.decompress(data[offset:end], format=lzma.FORMAT_RAW, filters=COLUMN_FILTERS)
-        except lzma.LZMAError as exc:
-            raise ValueError("invalid header column stream") from exc
-        if mode == 1:
-            lane = join_templates(lane, lane_size)
-        elif uses_ipv4:
-            lane = join_ipv4_dictionary(lane, lane_size)
-        elif uses_joint:
-            lane = join_ipv4_joint(lane, lane_size)
-        if len(lane) != lane_size:
-            raise ValueError("wrong header column size")
+        if extra is None:
+            lane = decode_column(data[offset:end], lane_size, mode)
+        else:
+            lane = extra(data[offset:end])
+            if len(lane) != lane_size:
+                raise ValueError("wrong header column size")
         columns.append(lane.split(b"\n"))
         offset = end
     if offset != len(data) or any(len(lane) != len(columns[0]) for lane in columns):
         raise ValueError("mismatched header columns")
+    return columns
+
+
+def join_header_columns(data: bytes, size: int, ipv4: bool = False, joint: bool = False,
+                        clock: bool = False) -> bytes:
+    columns = decode_header_columns(data, size, ipv4, joint, clock)
     return b"\n".join(b"".join(row) for row in zip(*columns))
 
 

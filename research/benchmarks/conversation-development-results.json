@@ -1,0 +1,197 @@
+{
+  "python": "3.12.10",
+  "files": [
+    {
+      "name": "Proxifier.log",
+      "input_bytes": 2541814,
+      "sha256": "d3b49ce02eaff3af6d190461b3c06363c9ee120ea01c2b3d3e7bee797d5217d7",
+      "wall_s": 21.089,
+      "methods": {
+        "typed": {
+          "columns": 6,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 88768,
+            "bzip2": 89494,
+            "lzma2": 88802
+          },
+          "best_bytes": 88768
+        },
+        "global-transition": {
+          "columns": 6,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 89469,
+            "bzip2": 90200,
+            "lzma2": 89502
+          },
+          "best_bytes": 89469
+        },
+        "source-transition": {
+          "columns": 6,
+          "source_lane": 5,
+          "bytes_by_codec": {
+            "deflate": 88554,
+            "bzip2": 89276,
+            "lzma2": 88590
+          },
+          "best_bytes": 88554
+        },
+        "source-grouping": {
+          "columns": 6,
+          "source_lane": 5,
+          "bytes_by_codec": {
+            "deflate": 84559,
+            "bzip2": 85268,
+            "lzma2": 84594
+          },
+          "best_bytes": 84559
+        }
+      }
+    },
+    {
+      "name": "Linux.log",
+      "input_bytes": 2349686,
+      "sha256": "b541078328bf5402c254e7e8971a95963c464858031889ff6e15b6d1a857d490",
+      "wall_s": 24.613,
+      "methods": {
+        "typed": {
+          "columns": 4,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 63831,
+            "bzip2": 64444,
+            "lzma2": 63874
+          },
+          "best_bytes": 63831
+        },
+        "global-transition": {
+          "columns": 4,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 67004,
+            "bzip2": 67633,
+            "lzma2": 67042
+          },
+          "best_bytes": 67004
+        },
+        "source-transition": {
+          "columns": 4,
+          "source_lane": 1,
+          "bytes_by_codec": {
+            "deflate": 67004,
+            "bzip2": 67619,
+            "lzma2": 67042
+          },
+          "best_bytes": 67004
+        },
+        "source-grouping": {
+          "columns": 4,
+          "source_lane": 1,
+          "bytes_by_codec": {
+            "deflate": 66292,
+            "bzip2": 66897,
+            "lzma2": 66330
+          },
+          "best_bytes": 66292
+        }
+      }
+    },
+    {
+      "name": "Zookeeper.log",
+      "input_bytes": 10426438,
+      "sha256": "5c793ff30e960e387845fa81e595977a9037bc4801ef67f6c3298622d5d4572a",
+      "wall_s": 139.39,
+      "methods": {
+        "typed": {
+          "columns": 2,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 74545,
+            "bzip2": 75212,
+            "lzma2": 74586
+          },
+          "best_bytes": 74545
+        },
+        "global-transition": {
+          "columns": 2,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 76883,
+            "bzip2": 77548,
+            "lzma2": 76922
+          },
+          "best_bytes": 76883
+        },
+        "source-transition": {
+          "columns": 2,
+          "source_lane": 0,
+          "bytes_by_codec": {
+            "deflate": 76883,
+            "bzip2": 77548,
+            "lzma2": 76922
+          },
+          "best_bytes": 76883
+        },
+        "source-grouping": {
+          "columns": 2,
+          "source_lane": 0,
+          "bytes_by_codec": {
+            "deflate": 75180,
+            "bzip2": 75833,
+            "lzma2": 75218
+          },
+          "best_bytes": 75180
+        }
+      }
+    },
+    {
+      "name": "Apache.log",
+      "input_bytes": 5135876,
+      "sha256": "23e616a1ed529bab9b20b9bc345d37035061eee971d246102bcc4937e51a039b",
+      "wall_s": 50.596,
+      "methods": {
+        "typed": {
+          "columns": 4,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 77431,
+            "bzip2": 78098,
+            "lzma2": 77470
+          },
+          "best_bytes": 77431
+        },
+        "global-transition": {
+          "columns": 4,
+          "source_lane": null,
+          "bytes_by_codec": {
+            "deflate": 100726,
+            "bzip2": 101503,
+            "lzma2": 100754
+          },
+          "best_bytes": 100726
+        },
+        "source-transition": {
+          "columns": 4,
+          "source_lane": 2,
+          "bytes_by_codec": {
+            "deflate": 99650,
+            "bzip2": 100393,
+            "lzma2": 99678
+          },
+          "best_bytes": 99650
+        },
+        "source-grouping": {
+          "columns": 4,
+          "source_lane": 2,
+          "bytes_by_codec": {
+            "deflate": 97040,
+            "bzip2": 97809,
+            "lzma2": 97074
+          },
+          "best_bytes": 97040
+        }
+      }
+    }
+  ]
+}
