@@ -1,0 +1,433 @@
+{
+  "formula": "100 * (1 - selected archive bytes / baseline bytes); aggregates sum bytes first",
+  "files": [
+    {
+      "name": "Apache.log",
+      "input_bytes": 5135876,
+      "sha256": "23e616a1ed529bab9b20b9bc345d37035061eee971d246102bcc4937e51a039b",
+      "stock_bytes": 157260,
+      "prior_bytes": 103506,
+      "joint_bytes": 82261,
+      "typed_bytes": 77431,
+      "selected_bytes": 77431,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-typed",
+      "selected_pct_smaller_than_stock": 50.7624,
+      "selected_pct_smaller_than_prior": 25.1918
+    },
+    {
+      "name": "Apache_2k.log",
+      "input_bytes": 171239,
+      "sha256": "c7efa3eb686e3a96bd2f8f4457b2a7887e9cf2f3649327f1b4e87af841363ce8",
+      "stock_bytes": 6744,
+      "prior_bytes": 3718,
+      "joint_bytes": 3630,
+      "typed_bytes": 3383,
+      "selected_bytes": 3383,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-typed",
+      "selected_pct_smaller_than_stock": 49.8369,
+      "selected_pct_smaller_than_prior": 9.0102
+    },
+    {
+      "name": "BGL_2k.log",
+      "input_bytes": 317150,
+      "sha256": "2a819ea540909db682005c9cf948387a40729b5c2e9f19d430e29ce704825496",
+      "stock_bytes": 39324,
+      "prior_bytes": 29048,
+      "joint_bytes": 29048,
+      "typed_bytes": 29048,
+      "selected_bytes": 29048,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns",
+      "selected_pct_smaller_than_stock": 26.1316,
+      "selected_pct_smaller_than_prior": 0.0
+    },
+    {
+      "name": "HDFS_2k.log",
+      "input_bytes": 287848,
+      "sha256": "7c967000980c086ed55fa6544ba4f05fe66d44622795e890c68caf8bbb635035",
+      "stock_bytes": 42132,
+      "prior_bytes": 34177,
+      "joint_bytes": 31042,
+      "typed_bytes": 31042,
+      "selected_bytes": 31042,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-joint",
+      "selected_pct_smaller_than_stock": 26.322,
+      "selected_pct_smaller_than_prior": 9.1728
+    },
+    {
+      "name": "OpenSSH_2k.log",
+      "input_bytes": 225216,
+      "sha256": "1e4912727fa88245113d41b16a0cd25ceadba7f931e1c406542885b91254264f",
+      "stock_bytes": 9740,
+      "prior_bytes": 5607,
+      "joint_bytes": 5425,
+      "typed_bytes": 5275,
+      "selected_bytes": 5275,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-typed",
+      "selected_pct_smaller_than_stock": 45.8419,
+      "selected_pct_smaller_than_prior": 5.9212
+    },
+    {
+      "name": "pride-and-prejudice.txt",
+      "input_bytes": 717602,
+      "sha256": "441e778a4297bfc944dc254810e8ded3134cfb0e36d73eef6bb312b4ffd74d6a",
+      "stock_bytes": 182063,
+      "prior_bytes": 182081,
+      "joint_bytes": 230462,
+      "typed_bytes": 230462,
+      "selected_bytes": 182081,
+      "selected_codec": "bzip2",
+      "selected_transform": "raw",
+      "selected_pct_smaller_than_stock": -0.0099,
+      "selected_pct_smaller_than_prior": 0.0
+    },
+    {
+      "name": "rfc1951.txt",
+      "input_bytes": 36944,
+      "sha256": "5ebf4b5b7fe1c3a0c0ab9aa3ac8c0f3853a7dc484905e76e03b0b0f301350009",
+      "stock_bytes": 10156,
+      "prior_bytes": 10174,
+      "joint_bytes": 11239,
+      "typed_bytes": 11239,
+      "selected_bytes": 10174,
+      "selected_codec": "bzip2",
+      "selected_transform": "raw",
+      "selected_pct_smaller_than_stock": -0.1772,
+      "selected_pct_smaller_than_prior": 0.0
+    },
+    {
+      "name": "rfc9110.txt",
+      "input_bytes": 502941,
+      "sha256": "21c1cdce6ab0e5509b04d84a28000836c7a087cf786efe6f04877ebfff47232a",
+      "stock_bytes": 103017,
+      "prior_bytes": 103035,
+      "joint_bytes": 120798,
+      "typed_bytes": 120798,
+      "selected_bytes": 103035,
+      "selected_codec": "bzip2",
+      "selected_transform": "raw",
+      "selected_pct_smaller_than_stock": -0.0175,
+      "selected_pct_smaller_than_prior": 0.0
+    },
+    {
+      "name": "Spark_2k.log",
+      "input_bytes": 196268,
+      "sha256": "2e8b9a37fc5c238253e0b8e18a8bd5e489671def91767ae1192d28c8e1f95901",
+      "stock_bytes": 9064,
+      "prior_bytes": 4500,
+      "joint_bytes": 4475,
+      "typed_bytes": 4452,
+      "selected_bytes": 4452,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-typed",
+      "selected_pct_smaller_than_stock": 50.8826,
+      "selected_pct_smaller_than_prior": 1.0667
+    },
+    {
+      "name": "Linux.log",
+      "input_bytes": 2349686,
+      "sha256": "b541078328bf5402c254e7e8971a95963c464858031889ff6e15b6d1a857d490",
+      "stock_bytes": 104032,
+      "prior_bytes": 70347,
+      "joint_bytes": 67880,
+      "typed_bytes": 63831,
+      "selected_bytes": 63831,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-typed",
+      "selected_pct_smaller_than_stock": 38.6429,
+      "selected_pct_smaller_than_prior": 9.2627
+    },
+    {
+      "name": "Proxifier.log",
+      "input_bytes": 2541814,
+      "sha256": "d3b49ce02eaff3af6d190461b3c06363c9ee120ea01c2b3d3e7bee797d5217d7",
+      "stock_bytes": 107153,
+      "prior_bytes": 89088,
+      "joint_bytes": 88768,
+      "typed_bytes": 88768,
+      "selected_bytes": 88768,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-joint",
+      "selected_pct_smaller_than_stock": 17.1577,
+      "selected_pct_smaller_than_prior": 0.3592
+    },
+    {
+      "name": "Zookeeper.log",
+      "input_bytes": 10426438,
+      "sha256": "5c793ff30e960e387845fa81e595977a9037bc4801ef67f6c3298622d5d4572a",
+      "stock_bytes": 209336,
+      "prior_bytes": 75043,
+      "joint_bytes": 74545,
+      "typed_bytes": 74545,
+      "selected_bytes": 74545,
+      "selected_codec": "deflate",
+      "selected_transform": "header-columns-joint",
+      "selected_pct_smaller_than_stock": 64.3898,
+      "selected_pct_smaller_than_prior": 0.6636
+    },
+    {
+      "name": "Hadoop.log",
+      "input_bytes": 1462569,
+      "sha256": "150159e4690619af9007fd3c44750c771c9982dcc73c5b7d6b8d111a6fefd6de",
+      "stock_bytes": 38888,
+      "prior_bytes": 24014,
+      "joint_bytes": 24892,
+      "typed_bytes": 24892,
+      "selected_bytes": 24014,
+      "selected_codec": "lzma2",
+      "selected_transform": "template-delta",
+      "selected_pct_smaller_than_stock": 38.2483,
+      "selected_pct_smaller_than_prior": 0.0
+    },
+    {
+      "name": "OpenStack.log",
+      "input_bytes": 5436122,
+      "sha256": "7ab718fbb2f2b804893955cecf37ad9533cfa0efaf5b03009474d5bb019b6af4",
+      "stock_bytes": 332684,
+      "prior_bytes": 284706,
+      "joint_bytes": 284706,
+      "typed_bytes": 284706,
+      "selected_bytes": 284706,
+      "selected_codec": "lzma2",
+      "selected_transform": "header-columns-ipv4",
+      "selected_pct_smaller_than_stock": 14.4215,
+      "selected_pct_smaller_than_prior": 0.0
+    },
+    {
+      "name": "Mac.log",
+      "input_bytes": 16879552,
+      "sha256": "1508444de3c5ae538db936e5d52b41551e2a76cf38904886a0eed570e893de17",
+      "stock_bytes": 565512,
+      "prior_bytes": 302078,
+      "joint_bytes": 300346,
+      "typed_bytes": 295406,
+      "selected_bytes": 295406,
+      "selected_codec": "lzma2",
+      "selected_transform": "header-columns-typed",
+      "selected_pct_smaller_than_stock": 47.7631,
+      "selected_pct_smaller_than_prior": 2.2087
+    }
+  ],
+  "groups": {
+    "logs": {
+      "vs_prior": {
+        "files": 12,
+        "wins": 9,
+        "ties": 3,
+        "selected_bytes": 981901,
+        "baseline_bytes": 1025832,
+        "pct_smaller": 4.2825
+      },
+      "vs_stock": {
+        "files": 12,
+        "wins": 12,
+        "ties": 0,
+        "selected_bytes": 981901,
+        "baseline_bytes": 1621869,
+        "pct_smaller": 39.4587
+      }
+    },
+    "full_logs": {
+      "vs_prior": {
+        "files": 7,
+        "wins": 5,
+        "ties": 2,
+        "selected_bytes": 908701,
+        "baseline_bytes": 948782,
+        "pct_smaller": 4.2245
+      },
+      "vs_stock": {
+        "files": 7,
+        "wins": 7,
+        "ties": 0,
+        "selected_bytes": 908701,
+        "baseline_bytes": 1514865,
+        "pct_smaller": 40.0144
+      }
+    },
+    "prose": {
+      "vs_prior": {
+        "files": 3,
+        "wins": 0,
+        "ties": 3,
+        "selected_bytes": 295290,
+        "baseline_bytes": 295290,
+        "pct_smaller": 0.0
+      },
+      "vs_stock": {
+        "files": 3,
+        "wins": 0,
+        "ties": 0,
+        "selected_bytes": 295290,
+        "baseline_bytes": 295236,
+        "pct_smaller": -0.0183
+      }
+    }
+  },
+  "logshrink_windows_adapter": {
+    "rows": [
+      {
+        "name": "Apache_2k.log",
+        "selected_bytes": 3383,
+        "bare_bytes": 3965,
+        "exact_bytes": 4302
+      },
+      {
+        "name": "BGL_2k.log",
+        "selected_bytes": 29048,
+        "bare_bytes": 31106,
+        "exact_bytes": 53889
+      },
+      {
+        "name": "HDFS_2k.log",
+        "selected_bytes": 31042,
+        "bare_bytes": 35628,
+        "exact_bytes": 39650
+      },
+      {
+        "name": "OpenSSH_2k.log",
+        "selected_bytes": 5275,
+        "bare_bytes": 4973,
+        "exact_bytes": 5670
+      },
+      {
+        "name": "Spark_2k.log",
+        "selected_bytes": 4452,
+        "bare_bytes": 5686,
+        "exact_bytes": 6807
+      },
+      {
+        "name": "Apache.log",
+        "selected_bytes": 77431,
+        "bare_bytes": 116742,
+        "exact_bytes": 117432
+      },
+      {
+        "name": "Linux.log",
+        "selected_bytes": 63831,
+        "bare_bytes": 80721,
+        "exact_bytes": 86863
+      },
+      {
+        "name": "Proxifier.log",
+        "selected_bytes": 88768,
+        "bare_bytes": 92384,
+        "exact_bytes": 114867
+      },
+      {
+        "name": "Zookeeper.log",
+        "selected_bytes": 74545,
+        "bare_bytes": 83773,
+        "exact_bytes": 237164
+      }
+    ],
+    "vs_bare": {
+      "files": 9,
+      "wins": 8,
+      "ties": 0,
+      "selected_bytes": 377775,
+      "baseline_bytes": 454978,
+      "pct_smaller": 16.9685
+    },
+    "vs_exact": {
+      "files": 9,
+      "wins": 9,
+      "ties": 0,
+      "selected_bytes": 377775,
+      "baseline_bytes": 666644,
+      "pct_smaller": 43.3318
+    }
+  },
+  "published_estimates_not_head_to_head": {
+    "LogFold": {
+      "rows": [
+        {
+          "name": "Apache.log",
+          "selected_bytes": 77431,
+          "implied_bytes": 88842.15260599561,
+          "included": false,
+          "pct_smaller_than_implied": 12.8443
+        },
+        {
+          "name": "Linux.log",
+          "selected_bytes": 63831,
+          "implied_bytes": 74574.26685286277,
+          "included": true,
+          "pct_smaller_than_implied": 14.4061
+        },
+        {
+          "name": "Proxifier.log",
+          "selected_bytes": 88768,
+          "implied_bytes": 87218.68030058676,
+          "included": true,
+          "pct_smaller_than_implied": -1.7764
+        },
+        {
+          "name": "Zookeeper.log",
+          "selected_bytes": 74545,
+          "implied_bytes": 71540.87044826095,
+          "included": true,
+          "pct_smaller_than_implied": -4.1992
+        }
+      ],
+      "aggregate": {
+        "files": 3,
+        "wins": 1,
+        "ties": 0,
+        "selected_bytes": 227144,
+        "baseline_bytes": 233333.8176,
+        "pct_smaller": 2.6528
+      }
+    },
+    "LogPrism": {
+      "rows": [
+        {
+          "name": "Apache.log",
+          "selected_bytes": 77431,
+          "implied_bytes": 79836.40603140059,
+          "included": true,
+          "pct_smaller_than_implied": 3.0129
+        },
+        {
+          "name": "Linux.log",
+          "selected_bytes": 63831,
+          "implied_bytes": 61280.70312703752,
+          "included": true,
+          "pct_smaller_than_implied": -4.1617
+        },
+        {
+          "name": "Proxifier.log",
+          "selected_bytes": 88768,
+          "implied_bytes": 85155.75061141077,
+          "included": true,
+          "pct_smaller_than_implied": -4.2419
+        },
+        {
+          "name": "Zookeeper.log",
+          "selected_bytes": 74545,
+          "implied_bytes": 72535.77938250477,
+          "included": true,
+          "pct_smaller_than_implied": -2.77
+        }
+      ],
+      "aggregate": {
+        "files": 4,
+        "wins": 1,
+        "ties": 0,
+        "selected_bytes": 304575,
+        "baseline_bytes": 298808.6392,
+        "pct_smaller": -1.9298
+      }
+    }
+  },
+  "dictionary_order_totals": {
+    "adaptive": 411539,
+    "encounter": 416069,
+    "numeric-gaps": 411541,
+    "transition-gaps": 418050
+  }
+}

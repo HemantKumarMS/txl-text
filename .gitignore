@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.txl
+*.egg-info/
+build/
+dist/
+TestData/
+LogShrink/
+rerun/
+compression-lab-inputs/**/*.log
+compression-lab-inputs/*.txt

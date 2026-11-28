@@ -1,0 +1,4 @@
+include txl.py compression_lab.py
+prune TestData
+prune compression-lab-inputs
+global-exclude *.txl

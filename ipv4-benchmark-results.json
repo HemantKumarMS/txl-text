@@ -1,0 +1,98 @@
+{
+  "python": "3.12.10",
+  "files": [
+    {
+      "name": "OpenSSH_2k.log",
+      "input_bytes": 225216,
+      "sha256": "1e4912727fa88245113d41b16a0cd25ceadba7f931e1c406542885b91254264f",
+      "native_bytes": {
+        "lzma2": 9740
+      },
+      "trials": [
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 9758,
+          "encode_s": 0.0917761999880895,
+          "decode_s": 0.00134830002207309
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns",
+          "archive_bytes": 6110,
+          "encode_s": 0.9873135999077931,
+          "decode_s": 0.016939799999818206
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 5662,
+          "encode_s": 1.2493152000242844,
+          "decode_s": 0.018591500003822148
+        }
+      ]
+    },
+    {
+      "name": "OpenStack.log",
+      "input_bytes": 5436122,
+      "sha256": "7ab718fbb2f2b804893955cecf37ad9533cfa0efaf5b03009474d5bb019b6af4",
+      "native_bytes": {
+        "lzma2": 332684
+      },
+      "trials": [
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 332702,
+          "encode_s": 5.350314100040123,
+          "decode_s": 0.03533469990361482
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns",
+          "archive_bytes": 288154,
+          "encode_s": 21.729873900068924,
+          "decode_s": 0.2708465999457985
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 284706,
+          "encode_s": 29.337732500047423,
+          "decode_s": 0.2934372000163421
+        }
+      ]
+    },
+    {
+      "name": "Hadoop.log",
+      "input_bytes": 1462569,
+      "sha256": "150159e4690619af9007fd3c44750c771c9982dcc73c5b7d6b8d111a6fefd6de",
+      "native_bytes": {
+        "lzma2": 38888
+      },
+      "trials": [
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 38906,
+          "encode_s": 1.9788721000077203,
+          "decode_s": 0.006402999977581203
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns",
+          "archive_bytes": 25022,
+          "encode_s": 2.709042100002989,
+          "decode_s": 0.10196410003118217
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 25022,
+          "encode_s": 3.923558000009507,
+          "decode_s": 0.09878789994399995
+        }
+      ]
+    }
+  ]
+}

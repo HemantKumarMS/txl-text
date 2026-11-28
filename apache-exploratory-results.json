@@ -1,0 +1,30 @@
+{
+  "input": "Apache.log",
+  "input_bytes": 5135876,
+  "sha256": "23e616a1ed529bab9b20b9bc345d37035061eee971d246102bcc4937e51a039b",
+  "prior_txl_bytes": 103506,
+  "method": "Historical Apache-specific TXP2 and TXP3 prototypes; separate clock stream. All listed archives restored byte for byte. These measurements do not use the integrated TXL1 format.",
+  "clock_and_body_trials": [
+    {"body": "decimal only", "body_bytes": 66996, "archive_bytes": 98669},
+    {"body": "IPv4 only", "body_bytes": 74813, "archive_bytes": 106486},
+    {"body": "IPv4 + decimal", "body_bytes": 50032, "archive_bytes": 81695},
+    {"body": "IPv4 + decimal + global recency", "body_bytes": 51327, "archive_bytes": 82995},
+    {"body": "IPv4 + decimal + global/event recency", "body_bytes": 52391, "archive_bytes": 84059}
+  ],
+  "dictionary_trials": [
+    {"order": "sorted", "representation": "sorted deltas", "references": "row order", "archive_bytes": 77458},
+    {"order": "sorted", "representation": "raw words", "references": "row order", "archive_bytes": 78222},
+    {"order": "sorted", "representation": "sorted deltas", "references": "routed by event", "archive_bytes": 78347},
+    {"order": "sorted", "representation": "byte planes", "references": "row order", "archive_bytes": 78423},
+    {"order": "sorted", "representation": "raw words", "references": "routed by event", "archive_bytes": 79096},
+    {"order": "sorted", "representation": "byte planes", "references": "routed by event", "archive_bytes": 79388},
+    {"order": "first seen", "representation": "byte planes", "references": "row order", "archive_bytes": 81118},
+    {"order": "first seen", "representation": "raw words", "references": "row order", "archive_bytes": 81695},
+    {"order": "frequency", "representation": "byte planes", "references": "row order", "archive_bytes": 82833},
+    {"order": "first seen", "representation": "byte planes", "references": "routed by event", "archive_bytes": 82922},
+    {"order": "frequency", "representation": "raw words", "references": "row order", "archive_bytes": 83093},
+    {"order": "frequency", "representation": "byte planes", "references": "routed by event", "archive_bytes": 83283},
+    {"order": "first seen", "representation": "raw words", "references": "routed by event", "archive_bytes": 83422},
+    {"order": "frequency", "representation": "raw words", "references": "routed by event", "archive_bytes": 83806}
+  ]
+}

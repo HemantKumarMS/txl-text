@@ -1,0 +1,2669 @@
+{
+  "python": "3.12.10",
+  "files": [
+    {
+      "name": "demo-prose.txt",
+      "input_bytes": 105679,
+      "sha256": "38878660331d81cb0e503a2593b63b2dc91b558cd78828e17398c6b17ee39d1d",
+      "native_bytes": {
+        "deflate": 8960,
+        "bzip2": 4233,
+        "lzma2": 7456
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 8852,
+          "encode_s": 0.007093499996699393,
+          "decode_s": 0.0002332000294700265
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 4251,
+          "encode_s": 0.008923799963667989,
+          "decode_s": 0.0015945000341162086
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 7474,
+          "encode_s": 0.05710109998472035,
+          "decode_s": 0.0011207000352442265
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 8770,
+          "encode_s": 0.024441299960017204,
+          "decode_s": 0.022629700019024312
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 4736,
+          "encode_s": 0.02629980002529919,
+          "decode_s": 0.02495620003901422
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 7602,
+          "encode_s": 0.07513390004169196,
+          "decode_s": 0.022838099976070225
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 38472,
+          "encode_s": 0.08454939990770072,
+          "decode_s": 0.1504914000397548
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 27886,
+          "encode_s": 0.08328849996905774,
+          "decode_s": 0.15082199999596924
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 34802,
+          "encode_s": 0.1173584999050945,
+          "decode_s": 0.153067099978216
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 23498,
+          "encode_s": 0.04360489989630878,
+          "decode_s": 0.06419619999360293
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 13449,
+          "encode_s": 0.04430859989952296,
+          "decode_s": 0.06517750001512468
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 20310,
+          "encode_s": 0.08227239991538227,
+          "decode_s": 0.06441480002831668
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 14890,
+          "encode_s": 0.03891720005776733,
+          "decode_s": 0.042802599957212806
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 8063,
+          "encode_s": 0.033342599985189736,
+          "decode_s": 0.044162900070659816
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 13122,
+          "encode_s": 0.07616160006728023,
+          "decode_s": 0.04348670004401356
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 41432,
+          "encode_s": 0.01506639993749559,
+          "decode_s": 0.008662299951538444
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 33152,
+          "encode_s": 0.015214100014418364,
+          "decode_s": 0.01115049992222339
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 34698,
+          "encode_s": 0.05433289997745305,
+          "decode_s": 0.010298999957740307
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 41376,
+          "encode_s": 0.014264200115576386,
+          "decode_s": 0.008435499970801175
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 32898,
+          "encode_s": 0.015261700027622283,
+          "decode_s": 0.01129559997934848
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 34558,
+          "encode_s": 0.05090050003491342,
+          "decode_s": 0.010261300019919872
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 53640,
+          "encode_s": 0.04175149998627603,
+          "decode_s": 0.05213500000536442
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 48190,
+          "encode_s": 0.04185489995870739,
+          "decode_s": 0.05562130000907928
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 48550,
+          "encode_s": 0.07543399999849498,
+          "decode_s": 0.05526029993779957
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 9578,
+          "encode_s": 0.009954099892638624,
+          "decode_s": 0.0010107000125572085
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 4874,
+          "encode_s": 0.012548099854029715,
+          "decode_s": 0.002567299990914762
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 7938,
+          "encode_s": 0.05695399991236627,
+          "decode_s": 0.0016963999951258302
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 9578,
+          "encode_s": 0.010489699896425009,
+          "decode_s": 0.0009983000345528126
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 4874,
+          "encode_s": 0.01272400002926588,
+          "decode_s": 0.0023449999280273914
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 7938,
+          "encode_s": 0.057033499935641885,
+          "decode_s": 0.00155409995932132
+        }
+      ]
+    },
+    {
+      "name": "demo-fixed.log",
+      "input_bytes": 118800,
+      "sha256": "64e2375ce53302f0f57cee1851e55b1bd1acfafa2007e136f23dd6ce0fe784ef",
+      "native_bytes": {
+        "deflate": 17417,
+        "bzip2": 12073,
+        "lzma2": 9020
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 17309,
+          "encode_s": 0.011225700029172003,
+          "decode_s": 0.00030590000096708536
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 12091,
+          "encode_s": 0.006225200020708144,
+          "decode_s": 0.0020711999386548996
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 9038,
+          "encode_s": 0.05774929991457611,
+          "decode_s": 0.0012464000610634685
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 17367,
+          "encode_s": 0.02110580005683005,
+          "decode_s": 0.015005299937911332
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 12118,
+          "encode_s": 0.01637450000271201,
+          "decode_s": 0.01643860002513975
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 9074,
+          "encode_s": 0.06567649997305125,
+          "decode_s": 0.016156499972566962
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 17614,
+          "encode_s": 0.09101260011084378,
+          "decode_s": 0.16793449991382658
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 11773,
+          "encode_s": 0.10347540001384914,
+          "decode_s": 0.16879449994303286
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 11650,
+          "encode_s": 0.12355730007402599,
+          "decode_s": 0.16788849991280586
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 19659,
+          "encode_s": 0.04932130000088364,
+          "decode_s": 0.07151879998855293
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 14426,
+          "encode_s": 0.06342170003335923,
+          "decode_s": 0.07273240003269166
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 11598,
+          "encode_s": 0.09393319999799132,
+          "decode_s": 0.07202029996551573
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 17441,
+          "encode_s": 0.04586829990148544,
+          "decode_s": 0.04800870001781732
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 11823,
+          "encode_s": 0.04817389987874776,
+          "decode_s": 0.049388500046916306
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 7322,
+          "encode_s": 0.05990599992219359,
+          "decode_s": 0.04891580005642027
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 9245,
+          "encode_s": 0.030524999951012433,
+          "decode_s": 0.010725800064392388
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 5591,
+          "encode_s": 0.013125000055879354,
+          "decode_s": 0.011693599983118474
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 7482,
+          "encode_s": 0.0832036001374945,
+          "decode_s": 0.011601599981077015
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 9683,
+          "encode_s": 0.03308459999971092,
+          "decode_s": 0.010500899981707335
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 6270,
+          "encode_s": 0.013285099994391203,
+          "decode_s": 0.011534799938090146
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 7782,
+          "encode_s": 0.07958090002648532,
+          "decode_s": 0.011142099974676967
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 12687,
+          "encode_s": 0.11043820006307214,
+          "decode_s": 0.05795990000478923
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 8697,
+          "encode_s": 0.04198159999214113,
+          "decode_s": 0.05895590002182871
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 9770,
+          "encode_s": 0.11236159992404282,
+          "decode_s": 0.05709520005621016
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 4538,
+          "encode_s": 0.015355000039562583,
+          "decode_s": 0.01583699998445809
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 4656,
+          "encode_s": 0.016179800033569336,
+          "decode_s": 0.016072599915787578
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 3926,
+          "encode_s": 0.03561629995238036,
+          "decode_s": 0.015860400046221912
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 8568,
+          "encode_s": 0.01500290003605187,
+          "decode_s": 0.016907299985177815
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 6853,
+          "encode_s": 0.018092699931003153,
+          "decode_s": 0.01712580001913011
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 6626,
+          "encode_s": 0.03565059998072684,
+          "decode_s": 0.01750389998778701
+        }
+      ]
+    },
+    {
+      "name": "demo-interleaved.log",
+      "input_bytes": 100663,
+      "sha256": "1332b05b9a8c074a0972caa400bc78e01843b0692449f3a4e6426a7f7e7ccef9",
+      "native_bytes": {
+        "deflate": 17199,
+        "bzip2": 12108,
+        "lzma2": 12448
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 17079,
+          "encode_s": 0.006979599944315851,
+          "decode_s": 0.0002709000837057829
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 12126,
+          "encode_s": 0.006519600050523877,
+          "decode_s": 0.0017563001019880176
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 12466,
+          "encode_s": 0.051434900029562414,
+          "decode_s": 0.001282599987462163
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 17699,
+          "encode_s": 0.016740199993364513,
+          "decode_s": 0.018257200019434094
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 12522,
+          "encode_s": 0.016641200054436922,
+          "decode_s": 0.01675539999268949
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 12966,
+          "encode_s": 0.06292800011578947,
+          "decode_s": 0.016061400063335896
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 35095,
+          "encode_s": 0.07927990017924458,
+          "decode_s": 0.14184309996198863
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 29401,
+          "encode_s": 0.07953370013274252,
+          "decode_s": 0.14495420001912862
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 31418,
+          "encode_s": 0.11054240015801042,
+          "decode_s": 0.14394950005225837
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 28408,
+          "encode_s": 0.039935800014063716,
+          "decode_s": 0.06032789999153465
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 24104,
+          "encode_s": 0.0426867000060156,
+          "decode_s": 0.06241519993636757
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 23014,
+          "encode_s": 0.07619649998378009,
+          "decode_s": 0.06167590001132339
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 19725,
+          "encode_s": 0.031116000027395785,
+          "decode_s": 0.040761400014162064
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 15476,
+          "encode_s": 0.03227949992287904,
+          "decode_s": 0.042673900024965405
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 15918,
+          "encode_s": 0.07119129993952811,
+          "decode_s": 0.04175149998627603
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 31105,
+          "encode_s": 0.02043409994803369,
+          "decode_s": 0.010395199991762638
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 23282,
+          "encode_s": 0.014693299890495837,
+          "decode_s": 0.01245150004979223
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 22878,
+          "encode_s": 0.05061019991990179,
+          "decode_s": 0.011988400015980005
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 15293,
+          "encode_s": 0.0316585999680683,
+          "decode_s": 0.009274800075218081
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 10964,
+          "encode_s": 0.012130900053307414,
+          "decode_s": 0.01048069994430989
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 13122,
+          "encode_s": 0.06507020001299679,
+          "decode_s": 0.010271599981933832
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 20608,
+          "encode_s": 0.08131080004386604,
+          "decode_s": 0.0481714999768883
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 16395,
+          "encode_s": 0.036713399924337864,
+          "decode_s": 0.05229500005953014
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 18094,
+          "encode_s": 0.08658369991462678,
+          "decode_s": 0.04964890005066991
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 6947,
+          "encode_s": 0.012485999963246286,
+          "decode_s": 0.010039400076493621
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 6993,
+          "encode_s": 0.012854400090873241,
+          "decode_s": 0.010567300021648407
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 5846,
+          "encode_s": 0.03346660011447966,
+          "decode_s": 0.01038050011266023
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 10500,
+          "encode_s": 0.01199499994982034,
+          "decode_s": 0.010400800034403801
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 8452,
+          "encode_s": 0.012564800097607076,
+          "decode_s": 0.011199599946849048
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 8738,
+          "encode_s": 0.03384460008237511,
+          "decode_s": 0.011371699976734817
+        }
+      ]
+    },
+    {
+      "name": "demo-noise.bin",
+      "input_bytes": 65536,
+      "sha256": "fbfb0b4087d4ab807deff5770c5a57afa3dbffa4a6fe4037140cfd185924398f",
+      "native_bytes": {
+        "deflate": 65682,
+        "bzip2": 66195,
+        "lzma2": 65600
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 65574,
+          "encode_s": 0.0018026999896392226,
+          "decode_s": 5.119992420077324e-05
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 66213,
+          "encode_s": 0.007148599834181368,
+          "decode_s": 0.0029069000156596303
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 65618,
+          "encode_s": 0.03117699990980327,
+          "decode_s": 0.00021670002024620771
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 65722,
+          "encode_s": 0.006770499981939793,
+          "decode_s": 0.006764200050383806
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 66935,
+          "encode_s": 0.011666699894703925,
+          "decode_s": 0.009493799996562302
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 66750,
+          "encode_s": 0.03497269994113594,
+          "decode_s": 0.010102299973368645
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 65574,
+          "encode_s": 0.04946609993930906,
+          "decode_s": 0.09318710002116859
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 66210,
+          "encode_s": 0.05488419998437166,
+          "decode_s": 0.0957551000174135
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 65618,
+          "encode_s": 0.0771669999230653,
+          "decode_s": 0.09329220000654459
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 65574,
+          "encode_s": 0.02394430001731962,
+          "decode_s": 0.03896609996445477
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 66187,
+          "encode_s": 0.02926019998267293,
+          "decode_s": 0.041779899969697
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 65618,
+          "encode_s": 0.05221949995029718,
+          "decode_s": 0.03934380004648119
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 65574,
+          "encode_s": 0.017650100053288043,
+          "decode_s": 0.02652379998471588
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 66196,
+          "encode_s": 0.023007000098004937,
+          "decode_s": 0.029407299938611686
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 65618,
+          "encode_s": 0.046355900005437434,
+          "decode_s": 0.026533500058576465
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 65732,
+          "encode_s": 0.0048244999488815665,
+          "decode_s": 0.0029401000356301665
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 66332,
+          "encode_s": 0.01012669992633164,
+          "decode_s": 0.005875400034710765
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 65770,
+          "encode_s": 0.033590200007893145,
+          "decode_s": 0.003150800010189414
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 65732,
+          "encode_s": 0.0022492000134661794,
+          "decode_s": 0.0005483999848365784
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 66314,
+          "encode_s": 0.007651599938981235,
+          "decode_s": 0.0034244999988004565
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 65770,
+          "encode_s": 0.030274700024165213,
+          "decode_s": 0.0007409999379888177
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 65733,
+          "encode_s": 0.01793920004274696,
+          "decode_s": 0.02685679995920509
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 66362,
+          "encode_s": 0.023161100107245147,
+          "decode_s": 0.029715699958615005
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 65774,
+          "encode_s": 0.04547470004763454,
+          "decode_s": 0.027790899970568717
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 67769,
+          "encode_s": 0.00833260000217706,
+          "decode_s": 0.006018599960952997
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 68201,
+          "encode_s": 0.013186499942094088,
+          "decode_s": 0.00879480002913624
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 67854,
+          "encode_s": 0.036684799939394,
+          "decode_s": 0.006406600004993379
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 67769,
+          "encode_s": 0.008182100020349026,
+          "decode_s": 0.006576000014320016
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 68201,
+          "encode_s": 0.01301259989850223,
+          "decode_s": 0.008904700051061809
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 67854,
+          "encode_s": 0.03760569996666163,
+          "decode_s": 0.006445899954997003
+        }
+      ]
+    },
+    {
+      "name": "Apache_2k.log",
+      "input_bytes": 171239,
+      "sha256": "c7efa3eb686e3a96bd2f8f4457b2a7887e9cf2f3649327f1b4e87af841363ce8",
+      "native_bytes": {
+        "deflate": 9288,
+        "bzip2": 7119,
+        "lzma2": 6744
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 9182,
+          "encode_s": 0.004796199966222048,
+          "decode_s": 0.00037869997322559357
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 7137,
+          "encode_s": 0.014842299977317452,
+          "decode_s": 0.002074300078675151
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 6762,
+          "encode_s": 0.10374010005034506,
+          "decode_s": 0.0010224999859929085
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 9971,
+          "encode_s": 0.022882499964907765,
+          "decode_s": 0.026487400056794286
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 7677,
+          "encode_s": 0.03255519992671907,
+          "decode_s": 0.028707400080747902
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 7402,
+          "encode_s": 0.12645859993062913,
+          "decode_s": 0.027149199973791838
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 30089,
+          "encode_s": 0.13007329998072237,
+          "decode_s": 0.24224509997293353
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 24422,
+          "encode_s": 0.1354926999192685,
+          "decode_s": 0.2450288999825716
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 24742,
+          "encode_s": 0.18069829989690334,
+          "decode_s": 0.24342229997273535
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 21379,
+          "encode_s": 0.06297990004532039,
+          "decode_s": 0.1023012000368908
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 18821,
+          "encode_s": 0.07117960008326918,
+          "decode_s": 0.10570169996935874
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 17798,
+          "encode_s": 0.12127670005429536,
+          "decode_s": 0.1075806999579072
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 12040,
+          "encode_s": 0.04636600008234382,
+          "decode_s": 0.07303569989744574
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 9685,
+          "encode_s": 0.056464900146238506,
+          "decode_s": 0.071546999970451
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 9774,
+          "encode_s": 0.0968214999884367,
+          "decode_s": 0.07305970008019358
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 11990,
+          "encode_s": 0.025945400004275143,
+          "decode_s": 0.014364900067448616
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 8945,
+          "encode_s": 0.020857500028796494,
+          "decode_s": 0.01532890007365495
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 9366,
+          "encode_s": 0.1097949001705274,
+          "decode_s": 0.0146795999025926
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 12174,
+          "encode_s": 0.023433899972587824,
+          "decode_s": 0.013601900078356266
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 8992,
+          "encode_s": 0.02061809995211661,
+          "decode_s": 0.015267600072547793
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 9530,
+          "encode_s": 0.10028940008487552,
+          "decode_s": 0.014720800099894404
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 16168,
+          "encode_s": 0.0797922998899594,
+          "decode_s": 0.08144290000200272
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 13942,
+          "encode_s": 0.06064509996213019,
+          "decode_s": 0.08275609998963773
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 13614,
+          "encode_s": 0.13728939986322075,
+          "decode_s": 0.08208389999344945
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 4601,
+          "encode_s": 0.019120899960398674,
+          "decode_s": 0.013513899990357459
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 5067,
+          "encode_s": 0.016520700068213046,
+          "decode_s": 0.013784399954602122
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 4194,
+          "encode_s": 0.048504400067031384,
+          "decode_s": 0.013907899963669479
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 6110,
+          "encode_s": 0.016910400008782744,
+          "decode_s": 0.013806200004182756
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 6067,
+          "encode_s": 0.018889700062572956,
+          "decode_s": 0.014921900001354516
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 5098,
+          "encode_s": 0.04680809995625168,
+          "decode_s": 0.014443799969740212
+        }
+      ]
+    },
+    {
+      "name": "BGL_2k.log",
+      "input_bytes": 317150,
+      "sha256": "2a819ea540909db682005c9cf948387a40729b5c2e9f19d430e29ce704825496",
+      "native_bytes": {
+        "deflate": 56790,
+        "bzip2": 44779,
+        "lzma2": 39324
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 56690,
+          "encode_s": 0.021129800006747246,
+          "decode_s": 0.0009663000237196684
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 44797,
+          "encode_s": 0.02265389997046441,
+          "decode_s": 0.006199400057084858
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 39342,
+          "encode_s": 0.10873019997961819,
+          "decode_s": 0.0036049000918865204
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 59199,
+          "encode_s": 0.04874009999912232,
+          "decode_s": 0.04232279991265386
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 47285,
+          "encode_s": 0.04832439997699112,
+          "decode_s": 0.04792129993438721
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 41770,
+          "encode_s": 0.14238279999699444,
+          "decode_s": 0.045609200024046004
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 115865,
+          "encode_s": 0.2667123001301661,
+          "decode_s": 0.45390650001354516
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 118369,
+          "encode_s": 0.25744280009530485,
+          "decode_s": 0.45718879997730255
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 100974,
+          "encode_s": 0.32341980014462024,
+          "decode_s": 0.456488800002262
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 102912,
+          "encode_s": 0.1289884999860078,
+          "decode_s": 0.19121060008183122
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 95396,
+          "encode_s": 0.13082700001541525,
+          "decode_s": 0.20253609993960708
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 84958,
+          "encode_s": 0.21407820004969835,
+          "decode_s": 0.19468990003224462
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 65922,
+          "encode_s": 0.0933536000084132,
+          "decode_s": 0.12815349991433322
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 57215,
+          "encode_s": 0.10533070005476475,
+          "decode_s": 0.13408529991284013
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 53330,
+          "encode_s": 0.17301979998592287,
+          "decode_s": 0.13189630000852048
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 79291,
+          "encode_s": 0.16920460003893822,
+          "decode_s": 0.02451040002051741
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 72541,
+          "encode_s": 0.035820300108753145,
+          "decode_s": 0.02963490004185587
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 63634,
+          "encode_s": 0.18682990001980215,
+          "decode_s": 0.027589099947363138
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 75114,
+          "encode_s": 0.15971030003856868,
+          "decode_s": 0.023637899896129966
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 67422,
+          "encode_s": 0.034810999990440905,
+          "decode_s": 0.028718400048092008
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 59846,
+          "encode_s": 0.18397769995499402,
+          "decode_s": 0.027081599924713373
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 94909,
+          "encode_s": 0.28035320015624166,
+          "decode_s": 0.14865069999359548
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 91315,
+          "encode_s": 0.11184890009462833,
+          "decode_s": 0.15501460002269596
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 82870,
+          "encode_s": 0.24258430011104792,
+          "decode_s": 0.15286900009959936
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 45858,
+          "encode_s": 0.06957420008257031,
+          "decode_s": 0.061721400008536875
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 48441,
+          "encode_s": 0.06351890007499605,
+          "decode_s": 0.06450629991013557
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 40670,
+          "encode_s": 0.11862110008951277,
+          "decode_s": 0.0634383000433445
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 48532,
+          "encode_s": 0.06756240001413971,
+          "decode_s": 0.06397299992386252
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 50568,
+          "encode_s": 0.06742669991217554,
+          "decode_s": 0.06664430000819266
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 42018,
+          "encode_s": 0.12086779985111207,
+          "decode_s": 0.06571019999682903
+        }
+      ]
+    },
+    {
+      "name": "HDFS_2k.log",
+      "input_bytes": 287848,
+      "sha256": "7c967000980c086ed55fa6544ba4f05fe66d44622795e890c68caf8bbb635035",
+      "native_bytes": {
+        "deflate": 53988,
+        "bzip2": 42132,
+        "lzma2": 42348
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 53886,
+          "encode_s": 0.009634399903006852,
+          "decode_s": 0.0008815000765025616
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 42150,
+          "encode_s": 0.025044200010597706,
+          "decode_s": 0.005977099994197488
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 42366,
+          "encode_s": 0.09312919992953539,
+          "decode_s": 0.0036310000577941537
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 56046,
+          "encode_s": 0.036512800026685,
+          "decode_s": 0.039898699964396656
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 43498,
+          "encode_s": 0.05160529993008822,
+          "decode_s": 0.04542870004661381
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 44122,
+          "encode_s": 0.12173200002871454,
+          "decode_s": 0.042633899953216314
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 104570,
+          "encode_s": 0.23873330012429506,
+          "decode_s": 0.406338999979198
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 101068,
+          "encode_s": 0.23687919997610152,
+          "decode_s": 0.418694099993445
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 95230,
+          "encode_s": 0.29680230002850294,
+          "decode_s": 0.41373979998752475
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 81413,
+          "encode_s": 0.12312669993843883,
+          "decode_s": 0.1718528000637889
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 74874,
+          "encode_s": 0.1266609999584034,
+          "decode_s": 0.17989579995628446
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 71982,
+          "encode_s": 0.19920589996036142,
+          "decode_s": 0.17707850004080683
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 55522,
+          "encode_s": 0.0863590999506414,
+          "decode_s": 0.11695499997586012
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 48219,
+          "encode_s": 0.091913599986583,
+          "decode_s": 0.12164170003961772
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 49710,
+          "encode_s": 0.17831410001963377,
+          "decode_s": 0.11998800002038479
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 104912,
+          "encode_s": 0.053708899999037385,
+          "decode_s": 0.02281380002386868
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 88296,
+          "encode_s": 0.03768870001658797,
+          "decode_s": 0.036270300042815506
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 83102,
+          "encode_s": 0.12429150007665157,
+          "decode_s": 0.027447600034065545
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 105097,
+          "encode_s": 0.04261700005736202,
+          "decode_s": 0.022349699982441962
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 88526,
+          "encode_s": 0.03772430005483329,
+          "decode_s": 0.0290233000414446
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 83318,
+          "encode_s": 0.12215059995651245,
+          "decode_s": 0.02716219995636493
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 114678,
+          "encode_s": 0.14453609997872263,
+          "decode_s": 0.1365399999776855
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 111230,
+          "encode_s": 0.10733889997936785,
+          "decode_s": 0.1458234000019729
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 102310,
+          "encode_s": 0.1901712000835687,
+          "decode_s": 0.14205409993883222
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 38162,
+          "encode_s": 0.031874499982222915,
+          "decode_s": 0.026780599961057305
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 40826,
+          "encode_s": 0.03120509989093989,
+          "decode_s": 0.028917100047692657
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 35798,
+          "encode_s": 0.06622479984071106,
+          "decode_s": 0.02883209998253733
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 41173,
+          "encode_s": 0.03143790003377944,
+          "decode_s": 0.028709699981845915
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 42826,
+          "encode_s": 0.034908900037407875,
+          "decode_s": 0.0317014999454841
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 37318,
+          "encode_s": 0.07084259996190667,
+          "decode_s": 0.030969000072218478
+        }
+      ]
+    },
+    {
+      "name": "OpenSSH_2k.log",
+      "input_bytes": 225216,
+      "sha256": "1e4912727fa88245113d41b16a0cd25ceadba7f931e1c406542885b91254264f",
+      "native_bytes": {
+        "deflate": 15665,
+        "bzip2": 12019,
+        "lzma2": 9740
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 15557,
+          "encode_s": 0.007477900013327599,
+          "decode_s": 0.00041420001070946455
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 12037,
+          "encode_s": 0.01858410006389022,
+          "decode_s": 0.0029421000508591533
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 9758,
+          "encode_s": 0.08732339995913208,
+          "decode_s": 0.001307800062932074
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 16871,
+          "encode_s": 0.02950329997111112,
+          "decode_s": 0.03546689997892827
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 13148,
+          "encode_s": 0.04138259985484183,
+          "decode_s": 0.037171400035731494
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 10862,
+          "encode_s": 0.11171209998428822,
+          "decode_s": 0.03500559995882213
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 46983,
+          "encode_s": 0.16940550005529076,
+          "decode_s": 0.31782550003845245
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 44144,
+          "encode_s": 0.17684109997935593,
+          "decode_s": 0.3224958999780938
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 37954,
+          "encode_s": 0.21955819998402148,
+          "decode_s": 0.32052579999435693
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 35601,
+          "encode_s": 0.0827306000282988,
+          "decode_s": 0.13441759999841452
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 33777,
+          "encode_s": 0.09623720007948577,
+          "decode_s": 0.1380604999139905
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 27202,
+          "encode_s": 0.14516519999597222,
+          "decode_s": 0.13620609999634326
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 20202,
+          "encode_s": 0.06056499993428588,
+          "decode_s": 0.09059750009328127
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 17087,
+          "encode_s": 0.09526169998571277,
+          "decode_s": 0.09353239997290075
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 14034,
+          "encode_s": 0.10836029995698482,
+          "decode_s": 0.09307379997335374
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 23809,
+          "encode_s": 0.02304210001602769,
+          "decode_s": 0.01698769989889115
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 20767,
+          "encode_s": 0.030993799911811948,
+          "decode_s": 0.019127100007608533
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 17298,
+          "encode_s": 0.12710319994948804,
+          "decode_s": 0.01778959995135665
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 23760,
+          "encode_s": 0.02142540004570037,
+          "decode_s": 0.016176500008441508
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 20804,
+          "encode_s": 0.03206680004950613,
+          "decode_s": 0.01887849997729063
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 17314,
+          "encode_s": 0.12605410011019558,
+          "decode_s": 0.017707900027744472
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 30325,
+          "encode_s": 0.07937820011284202,
+          "decode_s": 0.105583900003694
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 30005,
+          "encode_s": 0.08390190009959042,
+          "decode_s": 0.10891769989393651
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 24834,
+          "encode_s": 0.15807230002246797,
+          "decode_s": 0.10694540000986308
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 9079,
+          "encode_s": 0.027699699974618852,
+          "decode_s": 0.02163750003091991
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 9895,
+          "encode_s": 0.02536189998500049,
+          "decode_s": 0.022808699985034764
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 8018,
+          "encode_s": 0.06423800007905811,
+          "decode_s": 0.022528699948452413
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 11133,
+          "encode_s": 0.029660800006240606,
+          "decode_s": 0.023395399912260473
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 11261,
+          "encode_s": 0.036476399982348084,
+          "decode_s": 0.024109199992381036
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 8898,
+          "encode_s": 0.06741670006886125,
+          "decode_s": 0.024022300029173493
+        }
+      ]
+    },
+    {
+      "name": "pride-and-prejudice.txt",
+      "input_bytes": 717602,
+      "sha256": "441e778a4297bfc944dc254810e8ded3134cfb0e36d73eef6bb312b4ffd74d6a",
+      "native_bytes": {
+        "deflate": 258871,
+        "bzip2": 182063,
+        "lzma2": 211544
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 258745,
+          "encode_s": 0.058949299971573055,
+          "decode_s": 0.00305049994494766
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 182081,
+          "encode_s": 0.05687959992792457,
+          "decode_s": 0.02763940009754151
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 211562,
+          "encode_s": 0.25396520004142076,
+          "decode_s": 0.011817999999038875
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 269468,
+          "encode_s": 0.2402000998845324,
+          "decode_s": 0.1409980000462383
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 195664,
+          "encode_s": 0.1481756999855861,
+          "decode_s": 0.16979179996997118
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 222690,
+          "encode_s": 0.3782412998843938,
+          "decode_s": 0.15027840004768223
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 515706,
+          "encode_s": 0.6859588000224903,
+          "decode_s": 1.021501100040041
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 545616,
+          "encode_s": 0.5781949999509379,
+          "decode_s": 1.0409328000387177
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 513918,
+          "encode_s": 0.6886317000025883,
+          "decode_s": 1.0343576999148354
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 530946,
+          "encode_s": 0.36321029998362064,
+          "decode_s": 0.4335013000527397
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 474377,
+          "encode_s": 0.30487700004596263,
+          "decode_s": 0.4689860000507906
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 489794,
+          "encode_s": 0.4402982001192868,
+          "decode_s": 0.45880299992859364
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 397995,
+          "encode_s": 0.31097519991453737,
+          "decode_s": 0.2944792000344023
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 329836,
+          "encode_s": 0.2341178999049589,
+          "decode_s": 0.3220293000340462
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 354646,
+          "encode_s": 0.3943236998748034,
+          "decode_s": 0.3080757000716403
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 557776,
+          "encode_s": 0.08801479986868799,
+          "decode_s": 0.06631900009233505
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 501850,
+          "encode_s": 0.11658619996160269,
+          "decode_s": 0.10410190001130104
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 511778,
+          "encode_s": 0.2465351999271661,
+          "decode_s": 0.09020289999898523
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 528831,
+          "encode_s": 0.08808589994441718,
+          "decode_s": 0.06245850003324449
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 464556,
+          "encode_s": 0.11086400004569441,
+          "decode_s": 0.09991779993288219
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 478310,
+          "encode_s": 0.2552860000869259,
+          "decode_s": 0.08494590001646429
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 592209,
+          "encode_s": 0.26890130003448576,
+          "decode_s": 0.3454587999731302
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 588375,
+          "encode_s": 0.2882571000372991,
+          "decode_s": 0.38330799993127584
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 562686,
+          "encode_s": 0.40168710006400943,
+          "decode_s": 0.37833420000970364
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 292611,
+          "encode_s": 0.1061902999645099,
+          "decode_s": 0.03659260005224496
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 214400,
+          "encode_s": 0.10638280003331602,
+          "decode_s": 0.06214559997897595
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 235114,
+          "encode_s": 0.30459089996293187,
+          "decode_s": 0.04592389997560531
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 292707,
+          "encode_s": 0.10774230002425611,
+          "decode_s": 0.03563209995627403
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 214496,
+          "encode_s": 0.10694409999996424,
+          "decode_s": 0.061155600007623434
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 235182,
+          "encode_s": 0.30429140001069754,
+          "decode_s": 0.04538309993222356
+        }
+      ]
+    },
+    {
+      "name": "rfc1951.txt",
+      "input_bytes": 36944,
+      "sha256": "5ebf4b5b7fe1c3a0c0ab9aa3ac8c0f3853a7dc484905e76e03b0b0f301350009",
+      "native_bytes": {
+        "deflate": 11225,
+        "bzip2": 10156,
+        "lzma2": 10280
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 11123,
+          "encode_s": 0.005659000016748905,
+          "decode_s": 0.000161800067871809
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 10174,
+          "encode_s": 0.00285950000397861,
+          "decode_s": 0.0010430000256747007
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 10298,
+          "encode_s": 0.026132300030440092,
+          "decode_s": 0.0007807000074535608
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 11653,
+          "encode_s": 0.010085999965667725,
+          "decode_s": 0.005755400052294135
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 10740,
+          "encode_s": 0.006585300085134804,
+          "decode_s": 0.006722799967974424
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 10738,
+          "encode_s": 0.030585800064727664,
+          "decode_s": 0.006366999936290085
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 25130,
+          "encode_s": 0.036251200013794005,
+          "decode_s": 0.05193750001490116
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 26437,
+          "encode_s": 0.03007990005426109,
+          "decode_s": 0.053470600047148764
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 24210,
+          "encode_s": 0.05061170004773885,
+          "decode_s": 0.053111899993382394
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 24588,
+          "encode_s": 0.0181984999217093,
+          "decode_s": 0.022140800021588802
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 24180,
+          "encode_s": 0.016194300027564168,
+          "decode_s": 0.02358559996355325
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 23178,
+          "encode_s": 0.03753769991453737,
+          "decode_s": 0.023484000004827976
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 17739,
+          "encode_s": 0.014312200131826103,
+          "decode_s": 0.014988799928687513
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 17158,
+          "encode_s": 0.012262500007636845,
+          "decode_s": 0.016270500025711954
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 16750,
+          "encode_s": 0.034148900071159005,
+          "decode_s": 0.015904200030490756
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 21420,
+          "encode_s": 0.008957599988207221,
+          "decode_s": 0.003286499995738268
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 21169,
+          "encode_s": 0.00602119998075068,
+          "decode_s": 0.004662799998186529
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 20074,
+          "encode_s": 0.02832530008163303,
+          "decode_s": 0.004470099927857518
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 22428,
+          "encode_s": 0.007167599978856742,
+          "decode_s": 0.003592299995943904
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 22295,
+          "encode_s": 0.006122800055891275,
+          "decode_s": 0.005001399898901582
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 21238,
+          "encode_s": 0.02885290002450347,
+          "decode_s": 0.004803600022569299
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 25885,
+          "encode_s": 0.02024149999488145,
+          "decode_s": 0.018378400010988116
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 26870,
+          "encode_s": 0.015317299985326827,
+          "decode_s": 0.019539900007657707
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 25022,
+          "encode_s": 0.037327999947592616,
+          "decode_s": 0.01946970005519688
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 13289,
+          "encode_s": 0.007708999910391867,
+          "decode_s": 0.003351300023496151
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 12341,
+          "encode_s": 0.006518499925732613,
+          "decode_s": 0.0045891000190749764
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 12062,
+          "encode_s": 0.02892509999219328,
+          "decode_s": 0.004195100045762956
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 13345,
+          "encode_s": 0.00760370003990829,
+          "decode_s": 0.003347499994561076
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 12394,
+          "encode_s": 0.006451900117099285,
+          "decode_s": 0.004320099949836731
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 12102,
+          "encode_s": 0.028743700007908046,
+          "decode_s": 0.004118599928915501
+        }
+      ]
+    },
+    {
+      "name": "rfc9110.txt",
+      "input_bytes": 502941,
+      "sha256": "21c1cdce6ab0e5509b04d84a28000836c7a087cf786efe6f04877ebfff47232a",
+      "native_bytes": {
+        "deflate": 139004,
+        "bzip2": 103017,
+        "lzma2": 111880
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 138902,
+          "encode_s": 0.05312060005962849,
+          "decode_s": 0.0019319000421091914
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 103035,
+          "encode_s": 0.037717800005339086,
+          "decode_s": 0.014305099961347878
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 111898,
+          "encode_s": 0.16909290000330657,
+          "decode_s": 0.007047499995678663
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 147738,
+          "encode_s": 0.15170709998346865,
+          "decode_s": 0.09159060008823872
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 113743,
+          "encode_s": 0.0958902999991551,
+          "decode_s": 0.10433540004305542
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 121298,
+          "encode_s": 0.236980399931781,
+          "decode_s": 0.09741719998419285
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 346921,
+          "encode_s": 0.47074440005235374,
+          "decode_s": 0.7088402999797836
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 371365,
+          "encode_s": 0.4019255999010056,
+          "decode_s": 0.72899990004953
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 342386,
+          "encode_s": 0.4901604999322444,
+          "decode_s": 0.7268644000869244
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 321733,
+          "encode_s": 0.25478589988779277,
+          "decode_s": 0.30524940008763224
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 295571,
+          "encode_s": 0.21466059994418174,
+          "decode_s": 0.3223133001010865
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 293638,
+          "encode_s": 0.30904969992116094,
+          "decode_s": 0.31685389997437596
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 222715,
+          "encode_s": 0.2002836000174284,
+          "decode_s": 0.20645479997619987
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 193509,
+          "encode_s": 0.16045730002224445,
+          "decode_s": 0.22025799995753914
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 199158,
+          "encode_s": 0.26964489999227226,
+          "decode_s": 0.21384260000195354
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 327836,
+          "encode_s": 0.08083320001605898,
+          "decode_s": 0.04527080000843853
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 308410,
+          "encode_s": 0.07685930002480745,
+          "decode_s": 0.06731389998458326
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 297862,
+          "encode_s": 0.1769936999771744,
+          "decode_s": 0.059908200055360794
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 351953,
+          "encode_s": 0.09157519997097552,
+          "decode_s": 0.04966350004542619
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 333795,
+          "encode_s": 0.07958999997936189,
+          "decode_s": 0.07325420004781336
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 324506,
+          "encode_s": 0.18292279995512217,
+          "decode_s": 0.06571810005698353
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 390724,
+          "encode_s": 0.21539589995518327,
+          "decode_s": 0.24894329998642206
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 404736,
+          "encode_s": 0.20408399996813387,
+          "decode_s": 0.2718362999148667
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 376266,
+          "encode_s": 0.2932944999774918,
+          "decode_s": 0.2663116999901831
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 167764,
+          "encode_s": 0.0936754000140354,
+          "decode_s": 0.040554000064730644
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 131332,
+          "encode_s": 0.08266590000130236,
+          "decode_s": 0.05388760007917881
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 134194,
+          "encode_s": 0.2080468999920413,
+          "decode_s": 0.04674139991402626
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 167881,
+          "encode_s": 0.09221760008949786,
+          "decode_s": 0.04048050008714199
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 131396,
+          "encode_s": 0.08295210008509457,
+          "decode_s": 0.05403090000618249
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 134294,
+          "encode_s": 0.21279730007518083,
+          "decode_s": 0.04688879998866469
+        }
+      ]
+    },
+    {
+      "name": "Spark_2k.log",
+      "input_bytes": 196268,
+      "sha256": "2e8b9a37fc5c238253e0b8e18a8bd5e489671def91767ae1192d28c8e1f95901",
+      "native_bytes": {
+        "deflate": 13164,
+        "bzip2": 10134,
+        "lzma2": 9064
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 13060,
+          "encode_s": 0.005075799999758601,
+          "decode_s": 0.00038330000825226307
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 10152,
+          "encode_s": 0.016384300077334046,
+          "decode_s": 0.0028469000244513154
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 9082,
+          "encode_s": 0.07848040002863854,
+          "decode_s": 0.0013695000670850277
+        },
+        {
+          "codec": "deflate",
+          "transform": "case-mask",
+          "archive_bytes": 15036,
+          "encode_s": 0.025910799973644316,
+          "decode_s": 0.03191700007300824
+        },
+        {
+          "codec": "bzip2",
+          "transform": "case-mask",
+          "archive_bytes": 11773,
+          "encode_s": 0.037864900077693164,
+          "decode_s": 0.0433558999793604
+        },
+        {
+          "codec": "lzma2",
+          "transform": "case-mask",
+          "archive_bytes": 10790,
+          "encode_s": 0.10403170005884022,
+          "decode_s": 0.032131200074218214
+        },
+        {
+          "codec": "deflate",
+          "transform": "bit-planes",
+          "archive_bytes": 44702,
+          "encode_s": 0.15469620004296303,
+          "decode_s": 0.2771833000006154
+        },
+        {
+          "codec": "bzip2",
+          "transform": "bit-planes",
+          "archive_bytes": 43030,
+          "encode_s": 0.16038080002181232,
+          "decode_s": 0.2838807998923585
+        },
+        {
+          "codec": "lzma2",
+          "transform": "bit-planes",
+          "archive_bytes": 39026,
+          "encode_s": 0.20257530000526458,
+          "decode_s": 0.28696970001328737
+        },
+        {
+          "codec": "deflate",
+          "transform": "octal-planes",
+          "archive_bytes": 32700,
+          "encode_s": 0.07353059994056821,
+          "decode_s": 0.11803480004891753
+        },
+        {
+          "codec": "bzip2",
+          "transform": "octal-planes",
+          "archive_bytes": 31012,
+          "encode_s": 0.08036889997310936,
+          "decode_s": 0.12173430004622787
+        },
+        {
+          "codec": "lzma2",
+          "transform": "octal-planes",
+          "archive_bytes": 26442,
+          "encode_s": 0.13175329996738583,
+          "decode_s": 0.11914790002629161
+        },
+        {
+          "codec": "deflate",
+          "transform": "hex-planes",
+          "archive_bytes": 17414,
+          "encode_s": 0.05263399996329099,
+          "decode_s": 0.07895750005263835
+        },
+        {
+          "codec": "bzip2",
+          "transform": "hex-planes",
+          "archive_bytes": 14978,
+          "encode_s": 0.06303420010954142,
+          "decode_s": 0.08155849995091558
+        },
+        {
+          "codec": "lzma2",
+          "transform": "hex-planes",
+          "archive_bytes": 13478,
+          "encode_s": 0.11062050005421042,
+          "decode_s": 0.08024199993815273
+        },
+        {
+          "codec": "deflate",
+          "transform": "line-up",
+          "archive_bytes": 26261,
+          "encode_s": 0.028767399955540895,
+          "decode_s": 0.01557020004838705
+        },
+        {
+          "codec": "bzip2",
+          "transform": "line-up",
+          "archive_bytes": 23664,
+          "encode_s": 0.022458899999037385,
+          "decode_s": 0.017750400002114475
+        },
+        {
+          "codec": "lzma2",
+          "transform": "line-up",
+          "archive_bytes": 18802,
+          "encode_s": 0.10963309986982495,
+          "decode_s": 0.016809500055387616
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up",
+          "archive_bytes": 26286,
+          "encode_s": 0.026543599902652204,
+          "decode_s": 0.0150605000089854
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up",
+          "archive_bytes": 23579,
+          "encode_s": 0.022771099815145135,
+          "decode_s": 0.017657000105828047
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up",
+          "archive_bytes": 18898,
+          "encode_s": 0.10207199992146343,
+          "decode_s": 0.01666349999140948
+        },
+        {
+          "codec": "deflate",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 34140,
+          "encode_s": 0.08540689991787076,
+          "decode_s": 0.09299390006344765
+        },
+        {
+          "codec": "bzip2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 34867,
+          "encode_s": 0.07054419990163296,
+          "decode_s": 0.09607849991880357
+        },
+        {
+          "codec": "lzma2",
+          "transform": "prefix-up+hex",
+          "archive_bytes": 27730,
+          "encode_s": 0.14512889983598143,
+          "decode_s": 0.09414630010724068
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 5410,
+          "encode_s": 0.02523170004133135,
+          "decode_s": 0.02034539997112006
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 5894,
+          "encode_s": 0.02212040009908378,
+          "decode_s": 0.019654400064609945
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 4830,
+          "encode_s": 0.06085680006071925,
+          "decode_s": 0.019313100026920438
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-columns",
+          "archive_bytes": 6881,
+          "encode_s": 0.02268609998282045,
+          "decode_s": 0.01937039999756962
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-columns",
+          "archive_bytes": 7185,
+          "encode_s": 0.022050199913792312,
+          "decode_s": 0.019753800006583333
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-columns",
+          "archive_bytes": 5842,
+          "encode_s": 0.05794229987077415,
+          "decode_s": 0.02012920007109642
+        }
+      ]
+    }
+  ]
+}

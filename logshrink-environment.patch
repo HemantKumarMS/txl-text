@@ -1,0 +1,44 @@
+diff --git a/python_compression/analyzer/property_miner.py b/python_compression/analyzer/property_miner.py
+--- a/python_compression/analyzer/property_miner.py
++++ b/python_compression/analyzer/property_miner.py
+@@ -58,7 +58,7 @@ def property_mining(log_seqs=None,
+         # sampled_property = {"EH": [], "EE": [], "VV": []}
+         tot_index = np.array([])
+         for sid, idxs in sampled_seqs_index.items():
+-            ori_index = np.array([range(idx*h, min((idx+1)* h, len(log_meta.eids))) for idx in idxs])
++            ori_index = [range(idx*h, min((idx+1)* h, len(log_meta.eids))) for idx in idxs]
+             ori_index = np.hstack(ori_index)
+             tot_index = np.concatenate([tot_index, ori_index])
+         tot_index = tot_index.astype(int)
+diff --git a/python_compression/decompression/restore.py b/python_compression/decompression/restore.py
+--- a/python_compression/decompression/restore.py
++++ b/python_compression/decompression/restore.py
+@@ -210,2 +210,3 @@ def load_log(path, head_msg):
+-    Logs.append(now_line)
++    if not start:
++        Logs.append(now_line)
+     return Logs
+diff --git a/python_compression/parser/LengthSearch.cpp b/python_compression/parser/LengthSearch.cpp
+--- a/python_compression/parser/LengthSearch.cpp
++++ b/python_compression/parser/LengthSearch.cpp
+@@ -10,7 +10,8 @@ int LengthSearch::addTemplate(int eid, std::string *tokens, int length, int Templ
+ {
+     // cout << "Insert template with length: " << length << " TemplateLength: " << TemplateLength << endl;
+     templateNode *tempnode = new templateNode(eid, tokens, length);
+     LengthTemplatePool[TemplateLength].push_back(tempnode);
++    return 0;
+ }
+ 
+ templateNode *LengthSearch::SearchTemplate(std::string *tokens, int length, int realLength)
+diff --git a/python_compression/preprocess.py b/python_compression/preprocess.py
+--- a/python_compression/preprocess.py
++++ b/python_compression/preprocess.py
+@@ -26,7 +26,7 @@ def lr_log_parsing(
+     
+     print("step 2.1: log parsing... {}".format(input_path))
+ 
+-    filename = input_path.split("/")[-1].split('.')[0]
++    filename = os.path.basename(input_path).split('.')[0]
+     input_dir = os.path.dirname(input_path)
+     input_dir += '/'
+     outdir += '/'

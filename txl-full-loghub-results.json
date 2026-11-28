@@ -1,0 +1,389 @@
+{
+  "python": "3.12.10",
+  "files": [
+    {
+      "name": "Apache.log",
+      "input_bytes": 5135876,
+      "sha256": "23e616a1ed529bab9b20b9bc345d37035061eee971d246102bcc4937e51a039b",
+      "native_bytes": {
+        "deflate": 240931,
+        "bzip2": 173827,
+        "lzma2": 157260
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 240831,
+          "encode_s": 0.11278919992037117,
+          "decode_s": 0.009066099999472499
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 173845,
+          "encode_s": 0.6019027999136597,
+          "decode_s": 0.06841480010189116
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 157278,
+          "encode_s": 3.5980519999284297,
+          "decode_s": 0.025115299969911575
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 159044,
+          "encode_s": 0.735063900006935,
+          "decode_s": 0.4669195000315085
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 158478,
+          "encode_s": 0.5731774000450969,
+          "decode_s": 0.4781243000179529
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 129894,
+          "encode_s": 1.075821700040251,
+          "decode_s": 0.4903291999362409
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns",
+          "archive_bytes": 103506,
+          "encode_s": 15.235723500140011,
+          "decode_s": 0.6195617999183014
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns",
+          "archive_bytes": 104283,
+          "encode_s": 15.243667000089772,
+          "decode_s": 0.6210964999627322
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns",
+          "archive_bytes": 103534,
+          "encode_s": 15.272971600061283,
+          "decode_s": 0.6195474000414833
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 103506,
+          "encode_s": 22.802244099904783,
+          "decode_s": 0.6009142999537289
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 104283,
+          "encode_s": 22.81038279994391,
+          "decode_s": 0.6082528999540955
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 103534,
+          "encode_s": 22.83879079995677,
+          "decode_s": 0.5966873000143096
+        }
+      ]
+    },
+    {
+      "name": "Linux.log",
+      "input_bytes": 2349686,
+      "sha256": "b541078328bf5402c254e7e8971a95963c464858031889ff6e15b6d1a857d490",
+      "native_bytes": {
+        "deflate": 209081,
+        "bzip2": 159641,
+        "lzma2": 104032
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 208983,
+          "encode_s": 0.08795040007680655,
+          "decode_s": 0.005184000008739531
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 159659,
+          "encode_s": 0.230615200009197,
+          "decode_s": 0.03776039998047054
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 104050,
+          "encode_s": 1.1450145000126213,
+          "decode_s": 0.013409899896942079
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 121469,
+          "encode_s": 0.39424789999611676,
+          "decode_s": 0.25195499998517334
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 110618,
+          "encode_s": 0.3102070001186803,
+          "decode_s": 0.26550699991639704
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 90578,
+          "encode_s": 0.5399587000720203,
+          "decode_s": 0.2574332000222057
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns",
+          "archive_bytes": 70347,
+          "encode_s": 6.467768199974671,
+          "decode_s": 0.2971319999778643
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns",
+          "archive_bytes": 70999,
+          "encode_s": 6.4734843000769615,
+          "decode_s": 0.30784489994402975
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns",
+          "archive_bytes": 70386,
+          "encode_s": 6.499669699929655,
+          "decode_s": 0.2957198000513017
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 70347,
+          "encode_s": 8.9210775999818,
+          "decode_s": 0.2866226000478491
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 70999,
+          "encode_s": 8.92677810008172,
+          "decode_s": 0.28879199991934
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 70386,
+          "encode_s": 8.952423100010492,
+          "decode_s": 0.2898772000335157
+        }
+      ]
+    },
+    {
+      "name": "Proxifier.log",
+      "input_bytes": 2541814,
+      "sha256": "d3b49ce02eaff3af6d190461b3c06363c9ee120ea01c2b3d3e7bee797d5217d7",
+      "native_bytes": {
+        "deflate": 161623,
+        "bzip2": 107153,
+        "lzma2": 112148
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 161517,
+          "encode_s": 0.05907149997074157,
+          "decode_s": 0.005571800051257014
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 107171,
+          "encode_s": 0.31322989996988326,
+          "decode_s": 0.04058899998199195
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 112166,
+          "encode_s": 1.8426594999618828,
+          "decode_s": 0.013623100006952882
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 131794,
+          "encode_s": 0.4258534999098629,
+          "decode_s": 0.2532327000517398
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 131415,
+          "encode_s": 0.31748119997791946,
+          "decode_s": 0.26428249990567565
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 113818,
+          "encode_s": 0.554368699900806,
+          "decode_s": 0.2643868000013754
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns",
+          "archive_bytes": 89088,
+          "encode_s": 6.063798899995163,
+          "decode_s": 0.26387080003041774
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns",
+          "archive_bytes": 89817,
+          "encode_s": 6.070663999998942,
+          "decode_s": 0.27122779993806034
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns",
+          "archive_bytes": 89122,
+          "encode_s": 6.098047400009818,
+          "decode_s": 0.26454060000833124
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 89088,
+          "encode_s": 7.531012999941595,
+          "decode_s": 0.26371100009419024
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 89817,
+          "encode_s": 7.5381870000856,
+          "decode_s": 0.26744930003769696
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 89122,
+          "encode_s": 7.565371399978176,
+          "decode_s": 0.26238650002051145
+        }
+      ]
+    },
+    {
+      "name": "Zookeeper.log",
+      "input_bytes": 10426438,
+      "sha256": "5c793ff30e960e387845fa81e595977a9037bc4801ef67f6c3298622d5d4572a",
+      "native_bytes": {
+        "deflate": 401267,
+        "bzip2": 288375,
+        "lzma2": 209336
+      },
+      "trials": [
+        {
+          "codec": "deflate",
+          "transform": "raw",
+          "archive_bytes": 401161,
+          "encode_s": 0.2918842000653967,
+          "decode_s": 0.016029799939133227
+        },
+        {
+          "codec": "bzip2",
+          "transform": "raw",
+          "archive_bytes": 288393,
+          "encode_s": 1.173958700033836,
+          "decode_s": 0.1323104000184685
+        },
+        {
+          "codec": "lzma2",
+          "transform": "raw",
+          "archive_bytes": 209354,
+          "encode_s": 38.88603619998321,
+          "decode_s": 0.039215800003148615
+        },
+        {
+          "codec": "deflate",
+          "transform": "template-delta",
+          "archive_bytes": 157264,
+          "encode_s": 1.3904850999824703,
+          "decode_s": 1.7795119000365958
+        },
+        {
+          "codec": "bzip2",
+          "transform": "template-delta",
+          "archive_bytes": 127236,
+          "encode_s": 1.4485411000205204,
+          "decode_s": 1.1161423999583349
+        },
+        {
+          "codec": "lzma2",
+          "transform": "template-delta",
+          "archive_bytes": 97526,
+          "encode_s": 1.889270200044848,
+          "decode_s": 1.191387299913913
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns",
+          "archive_bytes": 75043,
+          "encode_s": 44.44573800009675,
+          "decode_s": 1.154630500008352
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns",
+          "archive_bytes": 75707,
+          "encode_s": 44.451963100000285,
+          "decode_s": 1.16777890000958
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns",
+          "archive_bytes": 75082,
+          "encode_s": 44.47795980004594,
+          "decode_s": 1.1656155000673607
+        },
+        {
+          "codec": "deflate",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 75043,
+          "encode_s": 74.9171961999964,
+          "decode_s": 1.1897100999485701
+        },
+        {
+          "codec": "bzip2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 75707,
+          "encode_s": 74.92323399998713,
+          "decode_s": 1.1910823000362143
+        },
+        {
+          "codec": "lzma2",
+          "transform": "header-columns-ipv4",
+          "archive_bytes": 75082,
+          "encode_s": 74.94850990001578,
+          "decode_s": 1.191304099978879
+        }
+      ]
+    }
+  ]
+}

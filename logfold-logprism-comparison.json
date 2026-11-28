@@ -1,0 +1,177 @@
+{
+  "as_of": "2026-11-26",
+  "txl_measurements": "txl-full-loghub-results.json",
+  "method": "Measured TXL trials verified byte-for-byte. Published targets are local original bytes divided by the authors' reported compression ratio, not measured competitor archives. Percent smaller is 100 * (1 - TXL bytes / baseline bytes); negative means TXL is larger. Software installations are not included.",
+  "sources": {
+    "LogFold": {
+      "ratios_source": "https://arxiv.org/html/2603.20618v1#S5.T2",
+      "dataset_source": "https://arxiv.org/html/2603.20618v1#S5.T1",
+      "repository": "https://github.com/shanshw/LogFold",
+      "ratios": {
+        "Apache": 57.809,
+        "Linux": 31.508,
+        "Proxifier": 29.143,
+        "Zookeeper": 145.741
+      },
+      "exclude_from_total": [
+        "Apache"
+      ],
+      "note": "The author's repository contains only README and LICENSE; Apache is illustrative only because the paper lists 4.96 MB versus our 4.90 MiB. No input hashes or rival archive measurements were available to verify a direct comparison."
+    },
+    "LogPrism": {
+      "ratios_source": "https://arxiv.org/html/2601.17482v2#S4.T2",
+      "dataset_source": "https://arxiv.org/html/2601.17482v2#S2.T1",
+      "repository": "https://github.com/Lycc42/LogPrism",
+      "ratios": {
+        "Apache": 64.33,
+        "Linux": 38.343,
+        "Proxifier": 29.849,
+        "Zookeeper": 143.742
+      },
+      "exclude_from_total": [],
+      "note": "The author's repository is empty. Table II gives higher published ratios than the separate single-archive table for these four named logs. No input hashes or rival archive measurements were available to verify a direct comparison."
+    }
+  },
+  "files": [
+    {
+      "input": "Apache.log",
+      "input_bytes": 5135876,
+      "sha256": "23e616a1ed529bab9b20b9bc345d37035061eee971d246102bcc4937e51a039b",
+      "txl": {
+        "codec": "deflate",
+        "transform": "header-columns",
+        "archive_bytes": 103506,
+        "encode_s": 15.235723500140011,
+        "decode_s": 0.6195617999183014
+      },
+      "best_measured_native": {
+        "codec": "lzma2",
+        "archive_bytes": 157260
+      },
+      "published_targets": {
+        "LogFold": {
+          "published_ratio": 57.809,
+          "implied_archive_bytes": 88842.15,
+          "txl_pct_smaller": -16.51,
+          "included_in_total": false
+        },
+        "LogPrism": {
+          "published_ratio": 64.33,
+          "implied_archive_bytes": 79836.41,
+          "txl_pct_smaller": -29.65,
+          "included_in_total": true
+        }
+      }
+    },
+    {
+      "input": "Linux.log",
+      "input_bytes": 2349686,
+      "sha256": "b541078328bf5402c254e7e8971a95963c464858031889ff6e15b6d1a857d490",
+      "txl": {
+        "codec": "deflate",
+        "transform": "header-columns",
+        "archive_bytes": 70347,
+        "encode_s": 6.467768199974671,
+        "decode_s": 0.2971319999778643
+      },
+      "best_measured_native": {
+        "codec": "lzma2",
+        "archive_bytes": 104032
+      },
+      "published_targets": {
+        "LogFold": {
+          "published_ratio": 31.508,
+          "implied_archive_bytes": 74574.27,
+          "txl_pct_smaller": 5.67,
+          "included_in_total": true
+        },
+        "LogPrism": {
+          "published_ratio": 38.343,
+          "implied_archive_bytes": 61280.7,
+          "txl_pct_smaller": -14.79,
+          "included_in_total": true
+        }
+      }
+    },
+    {
+      "input": "Proxifier.log",
+      "input_bytes": 2541814,
+      "sha256": "d3b49ce02eaff3af6d190461b3c06363c9ee120ea01c2b3d3e7bee797d5217d7",
+      "txl": {
+        "codec": "deflate",
+        "transform": "header-columns",
+        "archive_bytes": 89088,
+        "encode_s": 6.063798899995163,
+        "decode_s": 0.26387080003041774
+      },
+      "best_measured_native": {
+        "codec": "bzip2",
+        "archive_bytes": 107153
+      },
+      "published_targets": {
+        "LogFold": {
+          "published_ratio": 29.143,
+          "implied_archive_bytes": 87218.68,
+          "txl_pct_smaller": -2.14,
+          "included_in_total": true
+        },
+        "LogPrism": {
+          "published_ratio": 29.849,
+          "implied_archive_bytes": 85155.75,
+          "txl_pct_smaller": -4.62,
+          "included_in_total": true
+        }
+      }
+    },
+    {
+      "input": "Zookeeper.log",
+      "input_bytes": 10426438,
+      "sha256": "5c793ff30e960e387845fa81e595977a9037bc4801ef67f6c3298622d5d4572a",
+      "txl": {
+        "codec": "deflate",
+        "transform": "header-columns",
+        "archive_bytes": 75043,
+        "encode_s": 44.44573800009675,
+        "decode_s": 1.154630500008352
+      },
+      "best_measured_native": {
+        "codec": "lzma2",
+        "archive_bytes": 209336
+      },
+      "published_targets": {
+        "LogFold": {
+          "published_ratio": 145.741,
+          "implied_archive_bytes": 71540.87,
+          "txl_pct_smaller": -4.9,
+          "included_in_total": true
+        },
+        "LogPrism": {
+          "published_ratio": 143.742,
+          "implied_archive_bytes": 72535.78,
+          "txl_pct_smaller": -3.46,
+          "included_in_total": true
+        }
+      }
+    }
+  ],
+  "totals": {
+    "LogFold": {
+      "files": 3,
+      "txl_bytes": 234478,
+      "implied_archive_bytes": 233333.82,
+      "txl_pct_smaller": -0.49
+    },
+    "LogPrism": {
+      "files": 4,
+      "txl_bytes": 337984,
+      "implied_archive_bytes": 298808.64,
+      "txl_pct_smaller": -13.11
+    },
+    "best_measured_native": {
+      "files": 4,
+      "txl_bytes": 337984,
+      "baseline_bytes": 577781,
+      "txl_pct_smaller": 41.5
+    }
+  }
+}

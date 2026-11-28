@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "file": "OpenStack.log",
+      "dataset": "OpenStack",
+      "source": "https://zenodo.org/records/8196385",
+      "source_archive": "OpenStack.tar.gz",
+      "source_member": "openstack_abnormal.log",
+      "selection": "smallest complete .log of at least 262144 bytes, ties by archive path",
+      "bytes": 5436122,
+      "sha256": "7ab718fbb2f2b804893955cecf37ad9533cfa0efaf5b03009474d5bb019b6af4"
+    },
+    {
+      "file": "Hadoop.log",
+      "dataset": "Hadoop",
+      "source": "https://zenodo.org/records/8196385",
+      "source_archive": "Hadoop.zip",
+      "source_member": "application_1445062781478_0017/container_1445062781478_0017_01_000001.log",
+      "selection": "smallest complete .log of at least 1048576 bytes, ties by archive path",
+      "bytes": 1462569,
+      "sha256": "150159e4690619af9007fd3c44750c771c9982dcc73c5b7d6b8d111a6fefd6de"
+    }
+  ]
+}
