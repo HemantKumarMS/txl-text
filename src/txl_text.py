@@ -21,9 +21,12 @@ from pathlib import Path
 from typing import Callable
 
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 HEADER = struct.Struct("<4sBBQI")
 MAGIC = b"TXL1"
+PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
+PNG_ARCHIVE_MAGIC = b"TXP1"
+PNG_INSTALL = 'install PNG support with python -m pip install "txl-text[png]" (or ".[png]" from source)'
 BIT_WIDTHS = (1,) * 8
 OCTAL_WIDTHS = (2, 3, 3)
 HEX_WIDTHS = (4, 4)
@@ -685,7 +688,22 @@ TRANSFORMS = (
 )
 
 
+def png_backend():
+    try:
+        if __package__:
+            from . import txl_png
+        else:
+            import txl_png
+    except ModuleNotFoundError as exc:
+        if exc.name not in ("PIL", "numpy"):
+            raise
+        raise ValueError(PNG_INSTALL) from exc
+    return txl_png
+
+
 def unpack_bytes(archive: bytes) -> bytes:
+    if archive.startswith(PNG_ARCHIVE_MAGIC):
+        return png_backend().unpack_image(archive)
     if len(archive) < HEADER.size:
         raise ValueError("truncated archive")
     magic, codec, transform, size, checksum = HEADER.unpack_from(archive)
@@ -827,7 +845,42 @@ def add_filters(parser: argparse.ArgumentParser, *, best: bool = False) -> None:
                        help="limit to this transform plus raw; repeat to select more")
     if best:
         group.add_argument("--best", action="store_true",
-                           help="try the size-first log candidates, including typed columns")
+                           help="try additional size-first candidates for text or PNG")
+
+
+def detect_format(data: bytes) -> str:
+    if data.startswith(PNG_SIGNATURE):
+        return "png"
+    sample = data[:8192]
+    if sample.startswith((b"%PDF-", b"GIF87a", b"GIF89a")):
+        return "raw"
+    text = sample.decode("utf-8", errors="replace")
+    irregular = sum(c == "\ufffd" or (not c.isprintable() and c not in "\t\r\n") for c in text)
+    return "text" if text and irregular * 20 <= len(text) else "raw"
+
+
+def pack_file_bytes(data: bytes, args) -> tuple[str, bytes]:
+    kind = args.format if args.format != "auto" else detect_format(data)
+    if args.transform:
+        transforms = args.transform
+    elif kind == "text":
+        transforms = ("template-delta", "header-columns-typed") if args.best else None
+    else:
+        transforms = ("raw",)
+    trial, raw = min(trials(data, args.codec, transforms), key=lambda item: item[0].archive_bytes)
+    if kind == "png" and not args.transform and not args.codec:
+        try:
+            backend = png_backend()
+        except ValueError as exc:
+            if args.format == "png":
+                raise
+            print(f"note: {exc}; using generic compression", file=sys.stderr)
+        else:
+            winner = backend.pack_image(data, best=args.best, max_bytes=len(raw))
+            if winner is not None:
+                method, archive = winner
+                return f"png/{method}", archive
+    return f"{trial.codec}/{trial.transform}", raw
 
 
 def main(argv=None) -> int:
@@ -845,6 +898,8 @@ def main(argv=None) -> int:
     pack = sub.add_parser("pack", help="try candidates and write the smallest verified TXL archive")
     pack.add_argument("input", type=Path)
     pack.add_argument("output", type=Path)
+    pack.add_argument("--format", choices=("auto", "text", "png", "raw"), default="auto",
+                      help="select input model (default: detect from file contents)")
     add_filters(pack, best=True)
     unpack = sub.add_parser("unpack", help="restore the original bytes from a TXL archive")
     unpack.add_argument("input", type=Path)
@@ -865,12 +920,15 @@ def main(argv=None) -> int:
                     json.dump({"python": sys.version.split()[0], "files": reports}, output, indent=2)
                     output.write("\n")
         elif args.command == "pack":
-            transforms = ("template-delta", "header-columns-typed") if args.best else args.transform
-            measured = trials(args.input.read_bytes(), args.codec, transforms)
-            result, archive = min(measured, key=lambda item: item[0].archive_bytes)
+            data = args.input.read_bytes()
+            if args.format == "png" and not data.startswith(PNG_SIGNATURE):
+                raise ValueError("--format png requires a PNG file")
+            if (args.format in ("png", "raw") and args.transform) or (args.format == "png" and args.codec):
+                raise ValueError("use --format text with --transform or --format raw with --codec")
+            method, archive = pack_file_bytes(data, args)
             with args.output.open("xb") as output:
                 output.write(archive)
-            print(f"{result.codec}/{result.transform}: {result.archive_bytes:,} verified archive bytes")
+            print(f"{method}: {len(archive):,} verified archive bytes")
         else:
             data = unpack_bytes(args.input.read_bytes())
             with args.output.open("xb") as output:

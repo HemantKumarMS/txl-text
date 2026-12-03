@@ -1,7 +1,7 @@
-# TXL: lossless compression for structured text
+# TXL: lossless compression for structured text and PNG
 
-TXL is an experimental, single-file archive format for text logs. It adds
-reversible field prediction to standard codecs. On the full LogHub Apache log,
+TXL is an experimental, single-file archiver for text and PNG images. It adds
+reversible prediction to standard codecs. On the full LogHub Apache log,
 the new typed mode produced **77,431 bytes**, **25.2% smaller** than prior TXL and
 **50.8% smaller** than the best stock codec tested. It restored the original
 5,135,876 bytes exactly. Across 12 logs, TXL's archives were **4.3% smaller**
@@ -12,28 +12,38 @@ TXL is not a ZIP-compatible format. Use a `.txl` extension and keep the decoder.
 
 ## Install and use
 
-TXL requires Python 3.10+ and has no runtime dependencies. The package is
-named `txl-text` and installs the `txl` command. Download the wheel from
-[GitHub Releases](https://github.com/HemantKumarMS/txl-text/releases), then run
-`python -m pip install .\txl_text-0.1.0-py3-none-any.whl`. Alternatively,
-install from source:
+TXL requires Python 3.10+. Install the [v0.2.0 GitHub release](https://github.com/HemantKumarMS/txl-text/releases/tag/v0.2.0)
+with PNG support:
 
 ```powershell
-git clone https://github.com/HemantKumarMS/txl-text.git
-cd txl-text
-python -m pip install .
+python -m pip install "txl-text[png] @ https://github.com/HemantKumarMS/txl-text/releases/download/v0.2.0/txl_text-0.2.0-py3-none-any.whl"
 txl pack example.log example.txl --best
 txl unpack example.txl restored.log
+txl pack picture.png picture.txl
+txl unpack picture.txl restored.png
 ```
+
+For a source checkout, use `python -m pip install ".[png]"` instead.
+Omit `[png]` for dependency-free text and generic compression.
 
 To try it without installing, run `python .\txl.py` instead of `txl` from the
 checkout. If the installed command isn't on `PATH`, use `python -m txl_text`.
 The original `compression_lab.py` still works from the checkout.
 
-`--best` tries the benchmarked size-first settings and keeps the smallest
-verified archive. It can take minutes on large logs. For files such as PDFs,
-use `--transform raw` to skip the text predictors. Neither command overwrites
-existing outputs, and existing `.txl` archives still work.
+`pack` detects PNG from its signature and recognizes likely UTF-8 text;
+otherwise it uses generic compression. Override detection with `--format
+text`, `--format png`, or `--format raw`. `--best` tries more candidates
+and can take longer. `unpack` detects the archive format from its header.
+Neither command overwrites existing outputs, and existing `.txl` archives
+still work.
+
+The PNG backend competes against generic compression and verifies the entire
+original PNG, including metadata. It falls back to generic compression if
+it cannot replay the PNG or the specialized archive is not smaller. Other
+image formats currently use generic compression. PNG replay may require
+matching encoder and decoder builds on another machine; the archive records
+the codec versions and checks SHA-256 before writing output. Use `--format
+raw` when you need an archive independent of the optional image libraries.
 
 ## Reproduce the research
 
@@ -57,7 +67,7 @@ results, not new modes in the released CLI.
 To run the tests from a checkout:
 
 ```powershell
-python -m pip install -e .
+python -m pip install -e ".[png]"
 python -m unittest -v
 ```
 

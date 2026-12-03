@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/python-pillow/Pillow",
+  "revision": "a4617f512464699eb7d8e0747e67ae697977393e",
+  "base_url": "https://raw.githubusercontent.com/python-pillow/Pillow/a4617f512464699eb7d8e0747e67ae697977393e/Tests/images/",
+  "selection": "An independent regression-fixture set, frozen before the comparison. The input headers identify these as 8-bit RGB or RGBA; some have transparency metadata, an ICC profile, interlacing, or animation. It is not representative of the whole web.",
+  "files": [
+    {"path": "apng/blend_op_over_near_transparent.png", "input_bytes": 28791, "sha256": "2b571f7034ef1fb355182cf00fa6ccd7d784720709f229e3bcc5948abf2f81ee"},
+    {"path": "apng/dispose_op_background.png", "input_bytes": 572, "sha256": "8f26f544d5f7f0c8d4448ca020c93f79b64e1d607c7c561082bc989ca2e91fad"},
+    {"path": "hopper.png", "input_bytes": 30605, "sha256": "dbdcb9a9f8ec2c54ff99e99636059bbd57194ed84e2cca5e53853aef293faf42"},
+    {"path": "icc_profile.png", "input_bytes": 5788, "sha256": "3cc9aa6b704cf327623dc060137d9c6264e274314061c27cc3597dc536be6a6b"},
+    {"path": "p_16.png", "input_bytes": 414, "sha256": "275bdbadaacf7df3756861623746b43a07b825e098946775ad243246625f72f7"},
+    {"path": "palette_wedge.png", "input_bytes": 16984, "sha256": "ea261c3ff878335e20f22b5689feaa8489c08b3f80d91b12d711d0b7240db994"},
+    {"path": "pil123rgba.png", "input_bytes": 28353, "sha256": "509bc7425aac43013fc3690cf18c3914604bd2a2878c6340e0397f1da64650d2"},
+    {"path": "rgb_trns.png", "input_bytes": 1595, "sha256": "1d3973fe4aaf813670044ee32da455858e56cf812088d6d29e87d4b3cadbf995"},
+    {"path": "tiff_16bit_RGB_target.png", "input_bytes": 6117, "sha256": "c8a90a05bfe5250b074d6467f572430fe90208c51ff21c74c4b8549fccfbc770"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "base_url": "https://raw.githubusercontent.com/python-pillow/Pillow/a4617f512464699eb7d8e0747e67ae697977393e/Tests/images/",
+  "method": "Decode the frozen JPEGs to RGB; crop 256 by 256 at the center with the origin snapped down to a multiple of 16 on each axis, limited to image bounds; save as PNG at level 6 (Pillow 12.3.0). The JPEGs are only used to build the fixtures, not as external files or previews when measuring the PNG archive.",
+  "files": [
+    {"name": "exif-72dpi-int.jpg", "width": 256, "height": 256, "jpeg_sha256": "9a77846a19a58f29bae67233c99f29fd2361536044176077c1ea4a2507c79b68", "png_input_bytes": 110592, "png_sha256": "4942c37ab12ccbf5b10a3444bdb34fc77b78131da9629ff22b77fb4205aa07b5"},
+    {"name": "flower.jpg", "width": 256, "height": 256, "jpeg_sha256": "8a9d04b92d0de5836c59ede8ae421235488e4031e893e07b1fe7e4b78f6a9901", "png_input_bytes": 107372, "png_sha256": "28b6b6a44836624d12c1ff232aaf751bed4faff95f8be860001b6e6308a29981"},
+    {"name": "rgb.jpg", "width": 100, "height": 100, "jpeg_sha256": "5bfb9390be297169d3f7507ffc23cbf0bd2418ffa58c819bc108c6ac05967e49", "png_input_bytes": 10029, "png_sha256": "8228be65ee5642267f7de0bbf6e5bc65d229ad71c519780f679ca3c92dabc7d4"}
+  ]
+}

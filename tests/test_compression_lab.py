@@ -5,6 +5,7 @@ import json
 import random
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from txl_text import (
@@ -12,9 +13,23 @@ from txl_text import (
     join_ipv4_joint, main, pack_clock_lane, pack_header_columns, split_ipv4_dictionary,
     split_ipv4_tokens, trials, unpack_bytes, unpack_clock_lane,
 )
+from txl_text import MAGIC, PNG_SIGNATURE
 
 
 class CompressionLabTests(unittest.TestCase):
+    def test_auto_falls_back_to_raw_for_png_without_the_optional_backend(self):
+        data = PNG_SIGNATURE + b"literal"
+        with tempfile.TemporaryDirectory() as work, contextlib.redirect_stdout(io.StringIO()), \
+                contextlib.redirect_stderr(io.StringIO()):
+            source, packed, rejected = (Path(work) / name for name in ("input", "archive", "rejected"))
+            source.write_bytes(data)
+            with patch("txl_text.png_backend", side_effect=ValueError("install PNG support")):
+                self.assertEqual(main(["pack", str(source), str(packed)]), 0)
+                self.assertEqual(main(["pack", str(source), str(rejected), "--format", "png"]), 1)
+            self.assertTrue(packed.read_bytes().startswith(MAGIC))
+            self.assertEqual(unpack_bytes(packed.read_bytes()), data)
+            self.assertFalse(rejected.exists())
+
     def test_transforms_preserve_exact_bytes(self):
         inputs = [
             b"",

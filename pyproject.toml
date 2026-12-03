@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "txl-text"
 dynamic = ["version"]
-description = "Byte-exact compression for structured text and logs"
+description = "Byte-exact compression for structured text and PNG images"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -21,13 +21,16 @@ classifiers = [
 [project.scripts]
 txl = "txl_text:main"
 
+[project.optional-dependencies]
+png = ["Pillow==12.3.0", "numpy>=1.26,<3"]
+
 [project.urls]
 Repository = "https://github.com/HemantKumarMS/txl-text"
 Issues = "https://github.com/HemantKumarMS/txl-text/issues"
 Paper = "https://github.com/HemantKumarMS/txl-text/blob/main/docs/PAPER.md"
 
 [tool.setuptools]
-py-modules = ["txl_text"]
+py-modules = ["txl_text", "txl_png"]
 package-dir = {"" = "src"}
 
 [tool.setuptools.dynamic]

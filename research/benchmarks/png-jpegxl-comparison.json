@@ -1,0 +1,846 @@
+{
+  "method": "Complete PNG archives, including reconstruction instructions. All JPEG XL candidates were decoded and compared byte-for-byte with the original PNG.",
+  "jpegxl_version": "cjxl v0.13.0 5a7da83 [_AVX2_,SSE4,SSE2] {Clang 22.1.3}",
+  "efforts": [
+    7,
+    9,
+    10
+  ],
+  "distance": 0,
+  "development": {
+    "previous_txl_or_original_bytes": 936018,
+    "additional_bytes_saved": 47522,
+    "summary": {
+      "files": [
+        {
+          "name": "synthetic-interface-default.png",
+          "input_bytes": 36411,
+          "best_external": "7z-deflate64",
+          "best_external_bytes": 27635,
+          "best_txl": "txl-png-raster-webp",
+          "best_txl_bytes": 6320,
+          "best_released_txl": "txl-raw-lzma2",
+          "best_released_txl_bytes": 27782,
+          "selected": "txl-png-raster-webp",
+          "selected_bytes": 6320,
+          "selected_bytes_saved_vs_external": 21315
+        },
+        {
+          "name": "synthetic-interface-opt.png",
+          "input_bytes": 35827,
+          "best_external": "7z-deflate64",
+          "best_external_bytes": 27513,
+          "best_txl": "txl-png-raster-webp",
+          "best_txl_bytes": 6320,
+          "best_released_txl": "txl-raw-lzma2",
+          "best_released_txl_bytes": 27638,
+          "selected": "txl-png-raster-webp",
+          "selected_bytes": 6320,
+          "selected_bytes_saved_vs_external": 21193
+        },
+        {
+          "name": "synthetic-gradient-default.png",
+          "input_bytes": 4571,
+          "best_external": "zstd-14",
+          "best_external_bytes": 713,
+          "best_txl": "txl-png-raster-webp",
+          "best_txl_bytes": 510,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 710,
+          "selected": "txl-png-raster-webp",
+          "selected_bytes": 510,
+          "selected_bytes_saved_vs_external": 203
+        },
+        {
+          "name": "synthetic-gradient-opt.png",
+          "input_bytes": 1832,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 493,
+          "best_txl": "txl-raw-deflate",
+          "best_txl_bytes": 482,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 482,
+          "selected": "txl-raw-deflate",
+          "selected_bytes": 482,
+          "selected_bytes_saved_vs_external": 11
+        },
+        {
+          "name": "nasa-blue-marble-default.png",
+          "input_bytes": 359174,
+          "best_external": "7z-lzma2",
+          "best_external_bytes": 354334,
+          "best_txl": "txl-png-raster-jpegxl-e10",
+          "best_txl_bytes": 191425,
+          "best_released_txl": "txl-raw-bzip2",
+          "best_released_txl_bytes": 353751,
+          "selected": "txl-png-raster-jpegxl-e10",
+          "selected_bytes": 191425,
+          "selected_bytes_saved_vs_external": 162909
+        },
+        {
+          "name": "nasa-blue-marble-opt.png",
+          "input_bytes": 359543,
+          "best_external": "7z-lzma2",
+          "best_external_bytes": 350757,
+          "best_txl": "txl-png-raster-jpegxl-e10",
+          "best_txl_bytes": 191429,
+          "best_released_txl": "txl-raw-bzip2",
+          "best_released_txl_bytes": 349639,
+          "selected": "txl-png-raster-jpegxl-e10",
+          "selected_bytes": 191429,
+          "selected_bytes_saved_vs_external": 159328
+        },
+        {
+          "name": "synthetic-noise-default.png",
+          "input_bytes": 246239,
+          "best_external": "store",
+          "best_external_bytes": 246239,
+          "best_txl": "txl-png-raster-txl",
+          "best_txl_bytes": 246005,
+          "best_released_txl": "txl-raw-lzma2",
+          "best_released_txl_bytes": 246330,
+          "selected": "txl-png-raster-txl",
+          "selected_bytes": 246005,
+          "selected_bytes_saved_vs_external": 234
+        },
+        {
+          "name": "synthetic-noise-opt.png",
+          "input_bytes": 246413,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 246277,
+          "best_txl": "txl-png-raster-txl",
+          "best_txl_bytes": 246005,
+          "best_released_txl": "txl-raw-lzma2",
+          "best_released_txl_bytes": 246506,
+          "selected": "txl-png-raster-txl",
+          "selected_bytes": 246005,
+          "selected_bytes_saved_vs_external": 272
+        }
+      ],
+      "external_totals_by_method": {
+        "7z-deflate64": 1257779,
+        "7z-lzma2": 1254801,
+        "preflate-zstd": 1270958,
+        "store": 1290010,
+        "xz": 1255212,
+        "zip": 1265889,
+        "zstd-14": 1268675
+      },
+      "best_external_per_file_total": 1253961,
+      "released_txl_per_file_total": 1252838,
+      "txl_or_original_per_file_total": 888496,
+      "txl_or_original_wins": 8,
+      "txl_or_original_ties": 0,
+      "txl_or_original_bytes_saved": 365465,
+      "txl_or_original_pct_smaller": 29.1448,
+      "recipe_matches": 8
+    }
+  },
+  "holdout": {
+    "previous_txl_or_original_bytes": 72058,
+    "additional_bytes_saved": 3141,
+    "summary": {
+      "files": [
+        {
+          "name": "blend_op_over_near_transparent.png",
+          "input_bytes": 28791,
+          "best_external": "zstd-14",
+          "best_external_bytes": 1893,
+          "best_txl": "txl-raw-lzma2",
+          "best_txl_bytes": 1938,
+          "best_released_txl": "txl-raw-lzma2",
+          "best_released_txl_bytes": 1938,
+          "selected": "txl-raw-lzma2",
+          "selected_bytes": 1938,
+          "selected_bytes_saved_vs_external": -45
+        },
+        {
+          "name": "dispose_op_background.png",
+          "input_bytes": 572,
+          "best_external": "zstd-14",
+          "best_external_bytes": 261,
+          "best_txl": "txl-raw-deflate",
+          "best_txl_bytes": 248,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 248,
+          "selected": "txl-raw-deflate",
+          "selected_bytes": 248,
+          "selected_bytes_saved_vs_external": 13
+        },
+        {
+          "name": "hopper.png",
+          "input_bytes": 30605,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 22784,
+          "best_txl": "txl-png-raster-jpegxl-e9",
+          "best_txl_bytes": 19483,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 30630,
+          "selected": "txl-png-raster-jpegxl-e9",
+          "selected_bytes": 19483,
+          "selected_bytes_saved_vs_external": 3301
+        },
+        {
+          "name": "icc_profile.png",
+          "input_bytes": 5788,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 5043,
+          "best_txl": "txl-png-raster-jpegxl-e9",
+          "best_txl_bytes": 4941,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 5811,
+          "selected": "txl-png-raster-jpegxl-e9",
+          "selected_bytes": 4941,
+          "selected_bytes_saved_vs_external": 102
+        },
+        {
+          "name": "p_16.png",
+          "input_bytes": 414,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 154,
+          "best_txl": "txl-raw-deflate",
+          "best_txl_bytes": 156,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 156,
+          "selected": "txl-raw-deflate",
+          "selected_bytes": 156,
+          "selected_bytes_saved_vs_external": -2
+        },
+        {
+          "name": "palette_wedge.png",
+          "input_bytes": 16984,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 9114,
+          "best_txl": "txl-png-raster-webp",
+          "best_txl_bytes": 8074,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 16930,
+          "selected": "txl-png-raster-webp",
+          "selected_bytes": 8074,
+          "selected_bytes_saved_vs_external": 1040
+        },
+        {
+          "name": "pil123rgba.png",
+          "input_bytes": 28353,
+          "best_external": "store",
+          "best_external_bytes": 28353,
+          "best_txl": "txl-raw-deflate",
+          "best_txl_bytes": 28381,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 28381,
+          "selected": "store",
+          "selected_bytes": 28353,
+          "selected_bytes_saved_vs_external": 0
+        },
+        {
+          "name": "rgb_trns.png",
+          "input_bytes": 1595,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 1425,
+          "best_txl": "txl-png-raster-jpegxl-e10",
+          "best_txl_bytes": 1071,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 1618,
+          "selected": "txl-png-raster-jpegxl-e10",
+          "selected_bytes": 1071,
+          "selected_bytes_saved_vs_external": 354
+        },
+        {
+          "name": "tiff_16bit_RGB_target.png",
+          "input_bytes": 6117,
+          "best_external": "preflate-zstd",
+          "best_external_bytes": 5094,
+          "best_txl": "txl-png-raster-jpegxl-e9",
+          "best_txl_bytes": 4653,
+          "best_released_txl": "txl-raw-deflate",
+          "best_released_txl_bytes": 6140,
+          "selected": "txl-png-raster-jpegxl-e9",
+          "selected_bytes": 4653,
+          "selected_bytes_saved_vs_external": 441
+        }
+      ],
+      "external_totals_by_method": {
+        "7z-deflate64": 93280,
+        "7z-lzma2": 92849,
+        "preflate-zstd": 77893,
+        "store": 119219,
+        "xz": 92212,
+        "zip": 93413,
+        "zstd-14": 91823
+      },
+      "best_external_per_file_total": 74121,
+      "released_txl_per_file_total": 91852,
+      "txl_or_original_per_file_total": 68917,
+      "txl_or_original_wins": 6,
+      "txl_or_original_ties": 1,
+      "txl_or_original_bytes_saved": 5204,
+      "txl_or_original_pct_smaller": 7.021,
+      "recipe_matches": 8
+    }
+  },
+  "development_measurements": [
+    {
+      "name": "synthetic-interface-default.png",
+      "input_bytes": 36411,
+      "sha256": "8a2fd7e1dd74ac002c91c9aa9bdde746f7ea653ef5d3b734611bd43a67b8b6a5",
+      "archive_bytes": {
+        "store": 36411,
+        "zip": 27989,
+        "xz": 27764,
+        "7z-lzma2": 27726,
+        "7z-deflate64": 27635,
+        "preflate-zstd": 28046,
+        "zstd-14": 28046,
+        "txl-raw-deflate": 27847,
+        "txl-raw-bzip2": 30403,
+        "txl-raw-lzma2": 27782,
+        "txl-png-raster-webp": 6320,
+        "txl-png-raster-txl": 10894,
+        "txl-png-raster-jpegxl-e7": 8735,
+        "txl-png-raster-jpegxl-e9": 8272,
+        "txl-png-raster-jpegxl-e10": 7786
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 1,
+        "filtered_bytes": 922080
+      },
+      "replay_wall_s": 5.363
+    },
+    {
+      "name": "synthetic-interface-opt.png",
+      "input_bytes": 35827,
+      "sha256": "58174c46f1657858068a356df7922be4dcf9c01696bfd341915531010ea3f4fe",
+      "archive_bytes": {
+        "store": 35827,
+        "zip": 27881,
+        "xz": 27620,
+        "7z-lzma2": 27560,
+        "7z-deflate64": 27513,
+        "preflate-zstd": 27987,
+        "zstd-14": 27987,
+        "txl-raw-deflate": 27747,
+        "txl-raw-bzip2": 30181,
+        "txl-raw-lzma2": 27638,
+        "txl-png-raster-webp": 6320,
+        "txl-png-raster-txl": 10894,
+        "txl-png-raster-jpegxl-e7": 8735,
+        "txl-png-raster-jpegxl-e9": 8272,
+        "txl-png-raster-jpegxl-e10": 7786
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          9,
+          1,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 1,
+        "filtered_bytes": 922080
+      },
+      "replay_wall_s": 5.256
+    },
+    {
+      "name": "synthetic-gradient-default.png",
+      "input_bytes": 4571,
+      "sha256": "1b44208d8f7ff4b725fae336ded777da27411e8bb37c52395b10ba3c8f070bfa",
+      "archive_bytes": {
+        "store": 4571,
+        "zip": 850,
+        "xz": 748,
+        "7z-lzma2": 846,
+        "7z-deflate64": 856,
+        "preflate-zstd": 3127,
+        "zstd-14": 713,
+        "txl-raw-deflate": 710,
+        "txl-raw-bzip2": 1159,
+        "txl-raw-lzma2": 766,
+        "txl-png-raster-webp": 510,
+        "txl-png-raster-txl": 590,
+        "txl-png-raster-jpegxl-e7": 24786,
+        "txl-png-raster-jpegxl-e9": 12712,
+        "txl-png-raster-jpegxl-e10": 576
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 1,
+        "filtered_bytes": 590208
+      },
+      "replay_wall_s": 5.992
+    },
+    {
+      "name": "synthetic-gradient-opt.png",
+      "input_bytes": 1832,
+      "sha256": "60a962c7ad6b1da9488be0f42fd079f95f0b6edf31db5101a91f70db74a92235",
+      "archive_bytes": {
+        "store": 1832,
+        "zip": 614,
+        "xz": 516,
+        "7z-lzma2": 604,
+        "7z-deflate64": 607,
+        "preflate-zstd": 493,
+        "zstd-14": 494,
+        "txl-raw-deflate": 482,
+        "txl-raw-bzip2": 654,
+        "txl-raw-lzma2": 534,
+        "txl-png-raster-webp": 510,
+        "txl-png-raster-txl": 590,
+        "txl-png-raster-jpegxl-e7": 24786,
+        "txl-png-raster-jpegxl-e9": 12712,
+        "txl-png-raster-jpegxl-e10": 576
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          9,
+          1,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 1,
+        "filtered_bytes": 590208
+      },
+      "replay_wall_s": 5.994
+    },
+    {
+      "name": "nasa-blue-marble-default.png",
+      "input_bytes": 359174,
+      "sha256": "7c6cacc941dd55cb3542db2e269195eb4bc46bdbbad76e9868c123ae94b5442e",
+      "archive_bytes": {
+        "store": 359174,
+        "zip": 357951,
+        "xz": 354812,
+        "7z-lzma2": 354334,
+        "7z-deflate64": 354812,
+        "preflate-zstd": 359192,
+        "zstd-14": 359192,
+        "txl-raw-deflate": 357815,
+        "txl-raw-bzip2": 353751,
+        "txl-raw-lzma2": 354830,
+        "txl-png-raster-webp": 215186,
+        "txl-png-raster-txl": 226103,
+        "txl-png-raster-jpegxl-e7": 198211,
+        "txl-png-raster-jpegxl-e9": 197340,
+        "txl-png-raster-jpegxl-e10": 191425
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 6,
+        "filtered_bytes": 1229440
+      },
+      "replay_wall_s": 16.08
+    },
+    {
+      "name": "nasa-blue-marble-opt.png",
+      "input_bytes": 359543,
+      "sha256": "c5bd258ff71b2ea2a3f1cb5425a3c3c5febcedb27978d4b0eb9186e04295a57e",
+      "archive_bytes": {
+        "store": 359543,
+        "zip": 357496,
+        "xz": 350952,
+        "7z-lzma2": 350757,
+        "7z-deflate64": 353360,
+        "preflate-zstd": 359561,
+        "zstd-14": 359561,
+        "txl-raw-deflate": 357368,
+        "txl-raw-bzip2": 349639,
+        "txl-raw-lzma2": 350970,
+        "txl-png-raster-webp": 215190,
+        "txl-png-raster-txl": 226107,
+        "txl-png-raster-jpegxl-e7": 198215,
+        "txl-png-raster-jpegxl-e9": 197344,
+        "txl-png-raster-jpegxl-e10": 191429
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          9,
+          1,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 6,
+        "filtered_bytes": 1229440
+      },
+      "replay_wall_s": 16.02
+    },
+    {
+      "name": "synthetic-noise-default.png",
+      "input_bytes": 246239,
+      "sha256": "9e5071dee427e2b9f749ee1ba2388be95d3900aa9988b18e8c841712a5f8535e",
+      "archive_bytes": {
+        "store": 246239,
+        "zip": 246471,
+        "xz": 246312,
+        "7z-lzma2": 246404,
+        "7z-deflate64": 246415,
+        "preflate-zstd": 246275,
+        "zstd-14": 246254,
+        "txl-raw-deflate": 246337,
+        "txl-raw-bzip2": 247779,
+        "txl-raw-lzma2": 246330,
+        "txl-png-raster-webp": 246032,
+        "txl-png-raster-txl": 246005,
+        "txl-png-raster-jpegxl-e7": 265757,
+        "txl-png-raster-jpegxl-e9": 269177,
+        "txl-png-raster-jpegxl-e10": 273092
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          6,
+          0,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 4,
+        "filtered_bytes": 246016
+      },
+      "replay_wall_s": 27.947
+    },
+    {
+      "name": "synthetic-noise-opt.png",
+      "input_bytes": 246413,
+      "sha256": "cc091025dc6adbc0f56a007f1cd82a257c13439020181c80455eccbc96c7ec6d",
+      "archive_bytes": {
+        "store": 246413,
+        "zip": 246637,
+        "xz": 246488,
+        "7z-lzma2": 246570,
+        "7z-deflate64": 246581,
+        "preflate-zstd": 246277,
+        "zstd-14": 246428,
+        "txl-raw-deflate": 246511,
+        "txl-raw-bzip2": 247884,
+        "txl-raw-lzma2": 246506,
+        "txl-png-raster-webp": 246032,
+        "txl-png-raster-txl": 246005,
+        "txl-png-raster-jpegxl-e7": 265757,
+        "txl-png-raster-jpegxl-e9": 269177,
+        "txl-png-raster-jpegxl-e10": 273092
+      },
+      "png_replay": {
+        "recipe": [
+          0,
+          9,
+          1,
+          0
+        ],
+        "replay_engine": "Pillow",
+        "idat_chunks": 4,
+        "filtered_bytes": 246016
+      },
+      "replay_wall_s": 27.903
+    }
+  ],
+  "holdout_measurements": [
+    {
+      "name": "blend_op_over_near_transparent.png",
+      "input_bytes": 28791,
+      "sha256": "2b571f7034ef1fb355182cf00fa6ccd7d784720709f229e3bcc5948abf2f81ee",
+      "archive_bytes": {
+        "store": 28791,
+        "zip": 2607,
+        "xz": 1920,
+        "7z-lzma2": 2026,
+        "7z-deflate64": 2580,
+        "preflate-zstd": 5036,
+        "zstd-14": 1893,
+        "txl-raw-deflate": 2459,
+        "txl-raw-bzip2": 2681,
+        "txl-raw-lzma2": 1938,
+        "txl-png-filtered-xz": 1946
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          0
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 32832
+      },
+      "replay_wall_s": 0.03
+    },
+    {
+      "name": "dispose_op_background.png",
+      "input_bytes": 572,
+      "sha256": "8f26f544d5f7f0c8d4448ca020c93f79b64e1d607c7c561082bc989ca2e91fad",
+      "archive_bytes": {
+        "store": 572,
+        "zip": 378,
+        "xz": 296,
+        "7z-lzma2": 381,
+        "7z-deflate64": 372,
+        "preflate-zstd": 347,
+        "zstd-14": 261,
+        "txl-raw-deflate": 248,
+        "txl-raw-bzip2": 378,
+        "txl-raw-lzma2": 314,
+        "txl-png-filtered-xz": 386
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          0
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 32832
+      },
+      "replay_wall_s": 0.022
+    },
+    {
+      "name": "hopper.png",
+      "input_bytes": 30605,
+      "sha256": "dbdcb9a9f8ec2c54ff99e99636059bbd57194ed84e2cca5e53853aef293faf42",
+      "archive_bytes": {
+        "store": 30605,
+        "zip": 30730,
+        "xz": 30668,
+        "7z-lzma2": 30723,
+        "7z-deflate64": 30709,
+        "preflate-zstd": 22784,
+        "zstd-14": 30617,
+        "txl-raw-deflate": 30630,
+        "txl-raw-bzip2": 30977,
+        "txl-raw-lzma2": 30686,
+        "txl-png-filtered-xz": 27610,
+        "txl-png-raster-webp": 22118,
+        "txl-png-raster-txl": 22796,
+        "txl-png-raster-jpegxl-e7": 19727,
+        "txl-png-raster-jpegxl-e9": 19483,
+        "txl-png-raster-jpegxl-e10": 19653
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          7,
+          9,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 49280
+      },
+      "replay_wall_s": 3.037
+    },
+    {
+      "name": "icc_profile.png",
+      "input_bytes": 5788,
+      "sha256": "3cc9aa6b704cf327623dc060137d9c6264e274314061c27cc3597dc536be6a6b",
+      "archive_bytes": {
+        "store": 5788,
+        "zip": 5921,
+        "xz": 5848,
+        "7z-lzma2": 5914,
+        "7z-deflate64": 5915,
+        "preflate-zstd": 5043,
+        "zstd-14": 5800,
+        "txl-raw-deflate": 5811,
+        "txl-raw-bzip2": 6313,
+        "txl-raw-lzma2": 5866,
+        "txl-png-filtered-xz": 5542,
+        "txl-png-raster-webp": 4948,
+        "txl-png-raster-jpegxl-e7": 5033,
+        "txl-png-raster-jpegxl-e9": 4941,
+        "txl-png-raster-jpegxl-e10": 4966
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 13053
+      },
+      "replay_wall_s": 0.582
+    },
+    {
+      "name": "p_16.png",
+      "input_bytes": 414,
+      "sha256": "275bdbadaacf7df3756861623746b43a07b825e098946775ad243246625f72f7",
+      "archive_bytes": {
+        "store": 414,
+        "zip": 252,
+        "xz": 208,
+        "7z-lzma2": 259,
+        "7z-deflate64": 248,
+        "preflate-zstd": 154,
+        "zstd-14": 155,
+        "txl-raw-deflate": 156,
+        "txl-raw-bzip2": 265,
+        "txl-raw-lzma2": 226,
+        "txl-png-filtered-xz": 246,
+        "txl-png-raster-webp": 210,
+        "txl-png-raster-jpegxl-e7": 233,
+        "txl-png-raster-jpegxl-e9": 225,
+        "txl-png-raster-jpegxl-e10": 219
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 65664
+      },
+      "replay_wall_s": 0.602
+    },
+    {
+      "name": "palette_wedge.png",
+      "input_bytes": 16984,
+      "sha256": "ea261c3ff878335e20f22b5689feaa8489c08b3f80d91b12d711d0b7240db994",
+      "archive_bytes": {
+        "store": 16984,
+        "zip": 17044,
+        "xz": 17020,
+        "7z-lzma2": 17087,
+        "7z-deflate64": 16994,
+        "preflate-zstd": 9114,
+        "zstd-14": 16996,
+        "txl-raw-deflate": 16930,
+        "txl-raw-bzip2": 17294,
+        "txl-raw-lzma2": 17038,
+        "txl-png-filtered-xz": 13358,
+        "txl-png-raster-webp": 8074,
+        "txl-png-raster-txl": 8479,
+        "txl-png-raster-jpegxl-e7": 9770,
+        "txl-png-raster-jpegxl-e9": 9013,
+        "txl-png-raster-jpegxl-e10": 8449
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          9,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 49280
+      },
+      "replay_wall_s": 1.564
+    },
+    {
+      "name": "pil123rgba.png",
+      "input_bytes": 28353,
+      "sha256": "509bc7425aac43013fc3690cf18c3914604bd2a2878c6340e0397f1da64650d2",
+      "archive_bytes": {
+        "store": 28353,
+        "zip": 28489,
+        "xz": 28416,
+        "7z-lzma2": 28479,
+        "7z-deflate64": 28480,
+        "preflate-zstd": 28896,
+        "zstd-14": 28365,
+        "txl-raw-deflate": 28381,
+        "txl-raw-bzip2": 28844,
+        "txl-raw-lzma2": 28434
+      },
+      "png_replay": {
+        "recipe": "Pillow and zlib replay could not match"
+      },
+      "replay_wall_s": 0.35
+    },
+    {
+      "name": "rgb_trns.png",
+      "input_bytes": 1595,
+      "sha256": "1d3973fe4aaf813670044ee32da455858e56cf812088d6d29e87d4b3cadbf995",
+      "archive_bytes": {
+        "store": 1595,
+        "zip": 1722,
+        "xz": 1656,
+        "7z-lzma2": 1717,
+        "7z-deflate64": 1718,
+        "preflate-zstd": 1425,
+        "zstd-14": 1607,
+        "txl-raw-deflate": 1618,
+        "txl-raw-bzip2": 1986,
+        "txl-raw-lzma2": 1674,
+        "txl-png-filtered-xz": 1426,
+        "txl-png-raster-webp": 1294,
+        "txl-png-raster-txl": 1463,
+        "txl-png-raster-jpegxl-e7": 1724,
+        "txl-png-raster-jpegxl-e9": 1645,
+        "txl-png-raster-jpegxl-e10": 1071
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          9,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 12352
+      },
+      "replay_wall_s": 0.782
+    },
+    {
+      "name": "tiff_16bit_RGB_target.png",
+      "input_bytes": 6117,
+      "sha256": "c8a90a05bfe5250b074d6467f572430fe90208c51ff21c74c4b8549fccfbc770",
+      "archive_bytes": {
+        "store": 6117,
+        "zip": 6270,
+        "xz": 6180,
+        "7z-lzma2": 6263,
+        "7z-deflate64": 6264,
+        "preflate-zstd": 5094,
+        "zstd-14": 6129,
+        "txl-raw-deflate": 6140,
+        "txl-raw-bzip2": 6595,
+        "txl-raw-lzma2": 6198,
+        "txl-png-filtered-xz": 5950,
+        "txl-png-raster-webp": 4929,
+        "txl-png-raster-txl": 6052,
+        "txl-png-raster-jpegxl-e7": 4750,
+        "txl-png-raster-jpegxl-e9": 4653,
+        "txl-png-raster-jpegxl-e10": 4658
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 12040
+      },
+      "replay_wall_s": 1.002
+    }
+  ]
+}

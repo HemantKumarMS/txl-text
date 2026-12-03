@@ -1,0 +1,188 @@
+{
+  "method": "Complete per-file sizes, exact original PNG bytes. Experimental archives replay the original DEFLATE with the detected zlib recipe; unsupported bitstreams fall back to generic methods. Store has no container.",
+  "python": "3.12.10",
+  "pillow": "12.3.0",
+  "numpy": "2.4.4",
+  "zlib": "1.3.1",
+  "preflate_enabled": true,
+  "files": [
+    {
+      "name": "synthetic-interface-default.png",
+      "input_bytes": 36411,
+      "sha256": "8a2fd7e1dd74ac002c91c9aa9bdde746f7ea653ef5d3b734611bd43a67b8b6a5",
+      "archive_bytes": {
+        "store": 36411,
+        "zip": 27989,
+        "xz": 27764,
+        "7z-lzma2": 27726,
+        "7z-deflate64": 27635,
+        "preflate-zstd": 28046,
+        "zstd-14": 28046,
+        "txl-raw-deflate": 27847,
+        "txl-raw-bzip2": 30403,
+        "txl-raw-lzma2": 27782
+      },
+      "png_replay": {
+        "recipe": "zlib replay could not match"
+      },
+      "wall_s": 0.887
+    },
+    {
+      "name": "synthetic-interface-opt.png",
+      "input_bytes": 35827,
+      "sha256": "58174c46f1657858068a356df7922be4dcf9c01696bfd341915531010ea3f4fe",
+      "archive_bytes": {
+        "store": 35827,
+        "zip": 27881,
+        "xz": 27620,
+        "7z-lzma2": 27560,
+        "7z-deflate64": 27513,
+        "preflate-zstd": 27987,
+        "zstd-14": 27987,
+        "txl-raw-deflate": 27747,
+        "txl-raw-bzip2": 30181,
+        "txl-raw-lzma2": 27638
+      },
+      "png_replay": {
+        "recipe": "zlib replay could not match"
+      },
+      "wall_s": 0.865
+    },
+    {
+      "name": "synthetic-gradient-default.png",
+      "input_bytes": 4571,
+      "sha256": "1b44208d8f7ff4b725fae336ded777da27411e8bb37c52395b10ba3c8f070bfa",
+      "archive_bytes": {
+        "store": 4571,
+        "zip": 850,
+        "xz": 748,
+        "7z-lzma2": 846,
+        "7z-deflate64": 856,
+        "preflate-zstd": 3127,
+        "zstd-14": 713,
+        "txl-raw-deflate": 710,
+        "txl-raw-bzip2": 1159,
+        "txl-raw-lzma2": 766
+      },
+      "png_replay": {
+        "recipe": "zlib replay could not match"
+      },
+      "wall_s": 0.456
+    },
+    {
+      "name": "synthetic-gradient-opt.png",
+      "input_bytes": 1832,
+      "sha256": "60a962c7ad6b1da9488be0f42fd079f95f0b6edf31db5101a91f70db74a92235",
+      "archive_bytes": {
+        "store": 1832,
+        "zip": 614,
+        "xz": 516,
+        "7z-lzma2": 604,
+        "7z-deflate64": 607,
+        "preflate-zstd": 493,
+        "zstd-14": 494,
+        "txl-raw-deflate": 482,
+        "txl-raw-bzip2": 654,
+        "txl-raw-lzma2": 534
+      },
+      "png_replay": {
+        "recipe": "zlib replay could not match"
+      },
+      "wall_s": 0.381
+    },
+    {
+      "name": "nasa-blue-marble-default.png",
+      "input_bytes": 359174,
+      "sha256": "7c6cacc941dd55cb3542db2e269195eb4bc46bdbbad76e9868c123ae94b5442e",
+      "archive_bytes": {
+        "store": 359174,
+        "zip": 357951,
+        "xz": 354812,
+        "7z-lzma2": 354334,
+        "7z-deflate64": 354812,
+        "preflate-zstd": 359192,
+        "zstd-14": 359192,
+        "txl-raw-deflate": 357815,
+        "txl-raw-bzip2": 353751,
+        "txl-raw-lzma2": 354830
+      },
+      "png_replay": {
+        "recipe": "zlib replay could not match"
+      },
+      "wall_s": 2.532
+    },
+    {
+      "name": "nasa-blue-marble-opt.png",
+      "input_bytes": 359543,
+      "sha256": "c5bd258ff71b2ea2a3f1cb5425a3c3c5febcedb27978d4b0eb9186e04295a57e",
+      "archive_bytes": {
+        "store": 359543,
+        "zip": 357496,
+        "xz": 350952,
+        "7z-lzma2": 350757,
+        "7z-deflate64": 353360,
+        "preflate-zstd": 359561,
+        "zstd-14": 359561,
+        "txl-raw-deflate": 357368,
+        "txl-raw-bzip2": 349639,
+        "txl-raw-lzma2": 350970
+      },
+      "png_replay": {
+        "recipe": "zlib replay could not match"
+      },
+      "wall_s": 2.525
+    },
+    {
+      "name": "synthetic-noise-default.png",
+      "input_bytes": 246239,
+      "sha256": "9e5071dee427e2b9f749ee1ba2388be95d3900aa9988b18e8c841712a5f8535e",
+      "archive_bytes": {
+        "store": 246239,
+        "zip": 246471,
+        "xz": 246312,
+        "7z-lzma2": 246404,
+        "7z-deflate64": 246415,
+        "preflate-zstd": 246275,
+        "zstd-14": 246254,
+        "txl-raw-deflate": 246337,
+        "txl-raw-bzip2": 247779,
+        "txl-raw-lzma2": 246330
+      },
+      "png_replay": {
+        "recipe": "zlib replay could not match"
+      },
+      "wall_s": 1.01
+    },
+    {
+      "name": "synthetic-noise-opt.png",
+      "input_bytes": 246413,
+      "sha256": "cc091025dc6adbc0f56a007f1cd82a257c13439020181c80455eccbc96c7ec6d",
+      "archive_bytes": {
+        "store": 246413,
+        "zip": 246637,
+        "xz": 246488,
+        "7z-lzma2": 246570,
+        "7z-deflate64": 246581,
+        "preflate-zstd": 246277,
+        "zstd-14": 246428,
+        "txl-raw-deflate": 246511,
+        "txl-raw-bzip2": 247884,
+        "txl-raw-lzma2": 246506,
+        "txl-png-filtered-xz": 246222,
+        "txl-png-raster-webp": 246168,
+        "txl-png-raster-txl": 246141
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          9,
+          9,
+          1
+        ],
+        "idat_chunks": 4,
+        "filtered_bytes": 246016
+      },
+      "wall_s": 7.449
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "method": "Complete per-file sizes, exact original PNG bytes. Experimental archives replay the original DEFLATE with the detected zlib recipe; unsupported bitstreams fall back to generic methods. Store has no container.",
+  "python": "3.12.10",
+  "pillow": "12.3.0",
+  "numpy": "2.4.4",
+  "zlib": "1.3.1",
+  "preflate_enabled": true,
+  "files": [
+    {
+      "name": "blend_op_over_near_transparent.png",
+      "input_bytes": 28791,
+      "sha256": "2b571f7034ef1fb355182cf00fa6ccd7d784720709f229e3bcc5948abf2f81ee",
+      "archive_bytes": {
+        "store": 28791,
+        "zip": 2607,
+        "xz": 1920,
+        "7z-lzma2": 2026,
+        "7z-deflate64": 2580,
+        "preflate-zstd": 5036,
+        "zstd-14": 1893,
+        "txl-raw-deflate": 2459,
+        "txl-raw-bzip2": 2681,
+        "txl-raw-lzma2": 1938,
+        "txl-png-filtered-xz": 1946
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          0
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 32832
+      },
+      "wall_s": 0.438
+    },
+    {
+      "name": "dispose_op_background.png",
+      "input_bytes": 572,
+      "sha256": "8f26f544d5f7f0c8d4448ca020c93f79b64e1d607c7c561082bc989ca2e91fad",
+      "archive_bytes": {
+        "store": 572,
+        "zip": 378,
+        "xz": 296,
+        "7z-lzma2": 381,
+        "7z-deflate64": 372,
+        "preflate-zstd": 347,
+        "zstd-14": 261,
+        "txl-raw-deflate": 248,
+        "txl-raw-bzip2": 378,
+        "txl-raw-lzma2": 314,
+        "txl-png-filtered-xz": 386
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          0
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 32832
+      },
+      "wall_s": 0.224
+    },
+    {
+      "name": "hopper.png",
+      "input_bytes": 30605,
+      "sha256": "dbdcb9a9f8ec2c54ff99e99636059bbd57194ed84e2cca5e53853aef293faf42",
+      "archive_bytes": {
+        "store": 30605,
+        "zip": 30730,
+        "xz": 30668,
+        "7z-lzma2": 30723,
+        "7z-deflate64": 30709,
+        "preflate-zstd": 22784,
+        "zstd-14": 30617,
+        "txl-raw-deflate": 30630,
+        "txl-raw-bzip2": 30977,
+        "txl-raw-lzma2": 30686,
+        "txl-png-filtered-xz": 27610,
+        "txl-png-raster-webp": 22118,
+        "txl-png-raster-txl": 22796
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          7,
+          9,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 49280
+      },
+      "wall_s": 2.295
+    },
+    {
+      "name": "icc_profile.png",
+      "input_bytes": 5788,
+      "sha256": "3cc9aa6b704cf327623dc060137d9c6264e274314061c27cc3597dc536be6a6b",
+      "archive_bytes": {
+        "store": 5788,
+        "zip": 5921,
+        "xz": 5848,
+        "7z-lzma2": 5914,
+        "7z-deflate64": 5915,
+        "preflate-zstd": 5043,
+        "zstd-14": 5800,
+        "txl-raw-deflate": 5811,
+        "txl-raw-bzip2": 6313,
+        "txl-raw-lzma2": 5866,
+        "txl-png-filtered-xz": 5542,
+        "txl-png-raster-webp": 4948
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 13053
+      },
+      "wall_s": 0.389
+    },
+    {
+      "name": "p_16.png",
+      "input_bytes": 414,
+      "sha256": "275bdbadaacf7df3756861623746b43a07b825e098946775ad243246625f72f7",
+      "archive_bytes": {
+        "store": 414,
+        "zip": 252,
+        "xz": 208,
+        "7z-lzma2": 259,
+        "7z-deflate64": 248,
+        "preflate-zstd": 154,
+        "zstd-14": 155,
+        "txl-raw-deflate": 156,
+        "txl-raw-bzip2": 265,
+        "txl-raw-lzma2": 226,
+        "txl-png-filtered-xz": 246,
+        "txl-png-raster-webp": 210
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 65664
+      },
+      "wall_s": 0.38
+    },
+    {
+      "name": "palette_wedge.png",
+      "input_bytes": 16984,
+      "sha256": "ea261c3ff878335e20f22b5689feaa8489c08b3f80d91b12d711d0b7240db994",
+      "archive_bytes": {
+        "store": 16984,
+        "zip": 17044,
+        "xz": 17020,
+        "7z-lzma2": 17087,
+        "7z-deflate64": 16994,
+        "preflate-zstd": 9114,
+        "zstd-14": 16996,
+        "txl-raw-deflate": 16930,
+        "txl-raw-bzip2": 17294,
+        "txl-raw-lzma2": 17038,
+        "txl-png-filtered-xz": 13358,
+        "txl-png-raster-webp": 8074,
+        "txl-png-raster-txl": 8479
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          9,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 49280
+      },
+      "wall_s": 1.166
+    },
+    {
+      "name": "pil123rgba.png",
+      "input_bytes": 28353,
+      "sha256": "509bc7425aac43013fc3690cf18c3914604bd2a2878c6340e0397f1da64650d2",
+      "archive_bytes": {
+        "store": 28353,
+        "zip": 28489,
+        "xz": 28416,
+        "7z-lzma2": 28479,
+        "7z-deflate64": 28480,
+        "preflate-zstd": 28896,
+        "zstd-14": 28365,
+        "txl-raw-deflate": 28381,
+        "txl-raw-bzip2": 28844,
+        "txl-raw-lzma2": 28434
+      },
+      "png_replay": {
+        "recipe": "Pillow and zlib replay could not match"
+      },
+      "wall_s": 0.746
+    },
+    {
+      "name": "rgb_trns.png",
+      "input_bytes": 1595,
+      "sha256": "1d3973fe4aaf813670044ee32da455858e56cf812088d6d29e87d4b3cadbf995",
+      "archive_bytes": {
+        "store": 1595,
+        "zip": 1722,
+        "xz": 1656,
+        "7z-lzma2": 1717,
+        "7z-deflate64": 1718,
+        "preflate-zstd": 1425,
+        "zstd-14": 1607,
+        "txl-raw-deflate": 1618,
+        "txl-raw-bzip2": 1986,
+        "txl-raw-lzma2": 1674,
+        "txl-png-filtered-xz": 1426,
+        "txl-png-raster-webp": 1294,
+        "txl-png-raster-txl": 1463
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          9,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 12352
+      },
+      "wall_s": 0.609
+    },
+    {
+      "name": "tiff_16bit_RGB_target.png",
+      "input_bytes": 6117,
+      "sha256": "c8a90a05bfe5250b074d6467f572430fe90208c51ff21c74c4b8549fccfbc770",
+      "archive_bytes": {
+        "store": 6117,
+        "zip": 6270,
+        "xz": 6180,
+        "7z-lzma2": 6263,
+        "7z-deflate64": 6264,
+        "preflate-zstd": 5094,
+        "zstd-14": 6129,
+        "txl-raw-deflate": 6140,
+        "txl-raw-bzip2": 6595,
+        "txl-raw-lzma2": 6198,
+        "txl-png-filtered-xz": 5950,
+        "txl-png-raster-webp": 4929,
+        "txl-png-raster-txl": 6052
+      },
+      "png_replay": {
+        "recipe": [
+          15,
+          6,
+          8,
+          1
+        ],
+        "replay_engine": "zlib",
+        "idat_chunks": 1,
+        "filtered_bytes": 12040
+      },
+      "wall_s": 0.731
+    }
+  ]
+}

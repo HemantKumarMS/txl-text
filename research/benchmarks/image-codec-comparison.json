@@ -1,0 +1,132 @@
+{
+  "method": "Exact 8-bit RGB pixels, not original file bytes, metadata, or color profiles. Raw RGB LZMA2 includes the same fixed header size as an experimental image. All stock and experimental pixel streams were decoded and compared byte for byte.",
+  "python": "3.12.10",
+  "pillow": "12.3.0",
+  "numpy": "2.4.4",
+  "photo_source": {
+    "url": "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~small.jpg",
+    "sha256": "5b62bc51015e2eaee1978518b2c7e60ec67271608c6d6a8ce2a7bdc396af476f",
+    "original_file_bytes": 54586,
+    "byte_exact_xz_bytes": 51228,
+    "byte_exact_jpegxl_bytes": 43522
+  },
+  "files": [
+    {
+      "name": "synthetic-interface",
+      "width": 640,
+      "height": 480,
+      "rgb_bytes": 921600,
+      "rgb_sha256": "c45f170bbbf7311a0c69c41f9d4c18a5945b76ba5a3f8a040985236be1107a11",
+      "encoded_bytes": {
+        "raw-rgb-lzma2": 7526,
+        "png": 35775,
+        "webp-lossless": 6128,
+        "jpeg2000-reversible": 118228,
+        "jpegxl-lossless": 8080,
+        "adaptive-rgb": 12660,
+        "adaptive-green-delta": 10702
+      },
+      "selected_predictors": {
+        "adaptive-rgb": [
+          "raw",
+          "raw",
+          "raw"
+        ],
+        "adaptive-green-delta": [
+          "raw",
+          "raw",
+          "raw"
+        ]
+      }
+    },
+    {
+      "name": "synthetic-gradient",
+      "width": 512,
+      "height": 384,
+      "rgb_bytes": 589824,
+      "rgb_sha256": "f8de7526135eff5988bac18d65f79dda7d07033cb6f640b023283cd1b1cbaa1f",
+      "encoded_bytes": {
+        "raw-rgb-lzma2": 39109,
+        "png": 1781,
+        "webp-lossless": 322,
+        "jpeg2000-reversible": 5183,
+        "jpegxl-lossless": 12524,
+        "adaptive-rgb": 405,
+        "adaptive-green-delta": 402
+      },
+      "selected_predictors": {
+        "adaptive-rgb": [
+          "left-then-up",
+          "left-then-up",
+          "left-then-up"
+        ],
+        "adaptive-green-delta": [
+          "left-then-up",
+          "left-then-up",
+          "left-then-up"
+        ]
+      }
+    },
+    {
+      "name": "nasa-blue-marble",
+      "width": 640,
+      "height": 640,
+      "rgb_bytes": 1228800,
+      "rgb_sha256": "8ef77bf35e23a49871952517ed2688af126e6c597af768cf42d1230d9a54a918",
+      "encoded_bytes": {
+        "raw-rgb-lzma2": 351278,
+        "png": 359494,
+        "webp-lossless": 214994,
+        "jpeg2000-reversible": 363067,
+        "jpegxl-lossless": 197148,
+        "adaptive-rgb": 371889,
+        "adaptive-green-delta": 225911
+      },
+      "selected_predictors": {
+        "adaptive-rgb": [
+          "raw",
+          "up",
+          "up"
+        ],
+        "adaptive-green-delta": [
+          "up",
+          "up",
+          "left-then-up"
+        ]
+      }
+    },
+    {
+      "name": "synthetic-noise",
+      "width": 320,
+      "height": 256,
+      "rgb_bytes": 245760,
+      "rgb_sha256": "05571041e9907c7ba04ee3e7f4ad53cda3a4821cf660dcb9d2466af84c47bc2a",
+      "encoded_bytes": {
+        "raw-rgb-lzma2": 245793,
+        "png": 246365,
+        "webp-lossless": 245840,
+        "jpeg2000-reversible": 267815,
+        "jpegxl-lossless": 268985,
+        "adaptive-rgb": 245813,
+        "adaptive-green-delta": 245813
+      },
+      "selected_predictors": {
+        "adaptive-rgb": [
+          "raw",
+          "raw",
+          "raw"
+        ],
+        "adaptive-green-delta": [
+          "raw",
+          "raw",
+          "raw"
+        ]
+      }
+    }
+  ],
+  "jpegxl": {
+    "version": "cjxl v0.13.0 5a7da83 [_AVX2_,SSE4,SSE2] {Clang 22.1.3}\nCopyright (c) the JPEG XL Project",
+    "pixel_effort": 9,
+    "distance": 0
+  }
+}
